@@ -1,0 +1,66 @@
+[project]
+name = "docugraph"
+version = "0.1.0"
+description = "Local PDF question answering with verifiable source citations."
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+# Main dependencies: baseline components only, added in the step that needs them.
+dependencies = [
+    "docling>=2.131",
+    "fastapi>=0.142.2",
+    "httpx>=0.28",
+    "langgraph>=1.2",
+    "pydantic-settings>=2.15",
+    "python-multipart>=0.0.32",
+    "qdrant-client>=1.19.1,<1.20",
+    "sentence-transformers>=6.1",
+    "sqlalchemy>=2.1",
+    "streamlit>=1.64",
+    # CPU builds everywhere, so the GPU stays free for Ollama: direct dependencies only so that
+    # [tool.uv.sources] below can pick PyTorch's CPU index on Linux (PyPI's default is CUDA).
+    "torch>=2.14.1,<2.15",  # the evaluated version; upgrade deliberately on all platforms
+    "torchvision>=0.29.1,<0.30",
+    "transformers>=5.18",
+    "uvicorn>=0.54",
+]
+
+[dependency-groups]
+dev = [
+    "playwright>=1.63.0",
+    "pytest>=9.1",
+    "pyyaml>=6.0",
+    "ruff>=0.16",
+]
+# Optional extensions (Ragas, Phoenix) get their own group when their stage starts.
+# uv resolves all groups into one lockfile, so their pins must be checked against the core.
+
+[tool.uv.sources]
+# Windows wheels on PyPI are CPU-only already; Linux wheels on PyPI bundle CUDA.
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[build-system]
+requires = ["uv_build>=0.12,<0.13"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not integration and not gui'"
+markers = [
+    "integration: needs real models, GPU or local services (Qdrant, Ollama); run with -m integration",
+    "gui: drives the Streamlit page in a browser (Chrome or Playwright Chromium); run with -m gui",
+]

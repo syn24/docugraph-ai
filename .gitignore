@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments and secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Tool caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local work areas and compatibility checks
+work/
+
+# Local data: documents, models, databases, run artifacts
+data/
+models/
+runs/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Editors and OS
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+Thumbs.db
+.DS_Store

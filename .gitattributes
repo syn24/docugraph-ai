@@ -1,0 +1,3 @@
+# Evaluation datasets and verdicts are identified by the SHA-256 of their checked-out bytes.
+# Fixed CRLF line endings give every checkout (Windows, Linux, CI) the same bytes and hashes.
+evaluation/**/*.json text eol=crlf

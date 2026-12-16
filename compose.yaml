@@ -1,0 +1,15 @@
+# Local services for DocuGraph AI. Start with `docker compose up -d`.
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.19.1
+    ports:
+      # REST API on localhost only: Qdrant has no authentication by default.
+      # QDRANT_HOST_PORT (from .env) changes the host port, e.g. when Windows reserves 6333.
+      - "127.0.0.1:${QDRANT_HOST_PORT:-6333}:6333"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+
+volumes:
+  qdrant_storage:

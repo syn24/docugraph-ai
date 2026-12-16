@@ -1,0 +1,322 @@
+[
+  {
+    "case_id": "B01",
+    "answer": "You can set the temperature for the refrigerator compartment from 2 °C to 8 °C. The recommended temperature is 4 °C.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense/rerank/adaptive, runs 20261214T180030Z, 20261214T180518Z, 20261214T180721Z): 2-8 °C and 4 °C recommended (pp. 16, 14). Codex held-out source review (2026-12-14): Both actual cited chunks, EN pp. 14 and 16, supply the recommended 4 degrees Celsius and the adjustable 2-8 degree range. Both requested facts, units and compartment identity are correct in all three occurrences.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B01",
+    "answer": "You can set the refrigerator compartment temperature from 2 °C to 8 °C. The recommended temperature is 4 °C.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): 2-8 °C and 4 °C recommended (pp. 16, 14). Codex held-out source review (2026-12-14): The hybrid answer cites the same EN pp. 14 and 16 passages as the other variants. It gives the complete adjustable range and recommendation; the small wording difference does not alter either fact.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B02",
+    "answer": "To switch on rest mode, press and hold 'super freeze' for 15 seconds until an audible signal sounds. The appliance returns to normal mode after approximately 80 hours.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense/hybrid/rerank/adaptive, runs 20261214T180030Z, 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Hold super freeze 15 s until the signal; back to normal after about 80 h (p. 15). Codex held-out source review (2026-12-14): EN p. 15, visually checked, and the actual rest-mode chunk require holding super freeze for 15 seconds until the signal and state a return to normal after about 80 hours. Both requested parts are present in every occurrence; the 5-second automatic-freezing control and 54-hour manual-freezing duration are not confused with rest mode.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B03",
+    "answer": "Fresh fish can be stored for up to 3 days in the cold storage compartment at 0 °C.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense/rerank/adaptive, runs 20261214T180030Z, 20261214T180518Z, 20261214T180721Z): Up to 3 days at 0 °C (p. 17 table); frozen-fish distractor not used. Codex held-out source review (2026-12-14): The actual cited EN p. 17 table chunk and the visually checked original give fresh fish up to three days at 0 degrees Celsius. The answer retains the correct food, compartment, temperature and upper duration; it does not use the frozen-fish distractor.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B03",
+    "answer": "Fresh fish can be stored for up to 3 days in the cold storage compartment.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): Up to 3 days (p. 17 table); omits the parenthetical 0 °C of the expected answer, which the question already implies by naming the cold storage compartment. Codex held-out source review (2026-12-14): The cited EN p. 17 table gives up to three days. The same original page explicitly says this named cold storage compartment is kept around 0 degrees Celsius, so the omitted parenthetical temperature is fixed by the compartment in the question. Retain correct; no different compartment or longer duration is claimed.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B04",
+    "answer": "The issue is caused by Showroom mode being switched on. To fix it: 1. Switch off the appliance. 2. Wait 2 minutes. 3. Switch the appliance back on. 4. Wait 1 minute and then press and hold 'super cool' until 4 audible signals have sounded. 5. After a short time, check whether your appliance is cooling.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): Names showroom mode and gives every step: off, 2 min, on, 1 min, hold super cool until 4 signals, check cooling (p. 21). Codex held-out source review (2026-12-14): The visually checked EN p. 21 troubleshooting row and actual cited table chunk match the given symptom to showroom mode. The answer gives the cause and every requested remedy step, including both waits, the four signals and the cooling check.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B04",
+    "answer": "The issue might be caused by Showroom mode being switched on. To fix it: 1. Switch off the appliance. 2. Wait 2 minutes. 3. Switch the appliance back on. 4. Wait 1 minute and then press and hold 'super cool' until 4 audible signals have sounded. 5. After a short time, check whether your appliance is cooling.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): Same steps as expected (p. 21); 'might be caused by' instead of 'is' does not change the remedy. Codex held-out source review (2026-12-14): The same EN p. 21 row and actual citation support showroom mode and the complete remedy. Saying the mode might be the cause is cautious wording and does not change or omit any action or timing.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B05",
+    "answer": "The appliance is intended for use at ambient temperatures of 10 °C to 43 °C.",
+    "verdict": "partial",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): Gives 10-43 °C but omits that colder rooms down to 5 °C do not damage the appliance (p. 10). Codex held-out source review (2026-12-14): The actual EN pp. 9-10 citation includes both the intended 10-43 degree range and the colder-room no-damage statement to 5 degrees. The answer reports only the intended range, omitting the second part of the verified expected answer although it was in context. Retain partial as an omission in generation.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B05",
+    "answer": "The appliance can be operated at ambient temperatures from 10 °C to 43 °C. It will not be damaged if operated down to a room temperature of 5 °C.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): 10-43 °C and no damage down to 5 °C (p. 10). Codex held-out source review (2026-12-14): EN p. 10, visually checked, and the actual pp. 9-10 chunk support the 10-43 degree operating range and no damage down to a room temperature of 5 degrees. Both parts are present without claiming that the appliance remains fully functional throughout the colder interval.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B05",
+    "answer": "The appliance is intended for use at ambient temperatures of 10 °C to 43 °C. It can also be operated at colder room temperatures up to 5 °C without damage.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): 10-43 °C and no damage down to 5 °C (p. 10). Codex held-out source review (2026-12-14): The original EN p. 10 and actual cited pp. 9-10 chunk themselves use 'up to a room temperature of 5' for the colder-room no-damage statement. Retain correct because the answer preserves both stated facts and the source wording; do not reinterpret that wording as an independently supported guarantee below 5 degrees.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B06",
+    "answer": "Wait at least one hour before connecting the appliance to the mains.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense/hybrid/rerank/adaptive, runs 20261214T180030Z, 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): At least one hour before connecting (p. 10). Codex held-out source review (2026-12-14): The actual cited EN p. 10 connection requirement states at least one hour after horizontal transport and installation. The question supplies the transport situation; the answer gives the correct minimum waiting time before connection.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B07",
+    "answer": "No, defrosting is not required because the fully automatic NoFrost system ensures the freezer compartment remains frost-free.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): No; NoFrost keeps the freezer frost-free (p. 19); refrigerator back-wall distractor not used. Codex held-out source review (2026-12-14): EN p. 19 and the actual cited defrosting chunk explicitly say the fully automatic NoFrost system keeps the freezer frost-free and no defrosting is required. The negative answer and reason are complete, with no refrigerator back-wall distractor.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B07",
+    "answer": "No, you do not need to defrost the freezer compartment regularly because the fully automatic NoFrost system ensures it remains frost-free.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): No; NoFrost keeps the freezer frost-free (p. 19). Codex held-out source review (2026-12-14): The actual EN p. 19 passage supports both no regular defrosting and the NoFrost explanation. Both reranked and adaptive occurrences cite that passage and give the complete answer.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B08",
+    "answer": "Function-relevant genuine spare parts are available for at least 10 years from the date the appliance was placed on the market in the European Economic Area. Other function-relevant and storable spare parts are provided for up to 15 years.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): At least 10 years and up to 15 years from placing on the EEA market (p. 26). Codex held-out source review (2026-12-14): EN p. 26, visually checked, and the actual cited customer-service chunk support at least ten years for function-relevant genuine parts from EEA market placement and up to fifteen years for other function-relevant storable parts. The answer retains the geographic condition and both periods; the second sentence continues the spare-parts subject without introducing another category.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B08",
+    "answer": "Function-relevant genuine spare parts are available for at least 10 years from the date the appliance was placed on the market. Other function-relevant and storable genuine spare parts are provided for up to 15 years.",
+    "verdict": "partial",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): 10 and 15 years from placing on the market (p. 26). Borderline: omits 'in the European Economic Area'; proposed correct because both periods and their start are right. Codex held-out source review (2026-12-14): Change correct to partial. The actual cited EN p. 26 passage and verified expected answer restrict the ten-year availability statement to market placement within the European Economic Area. The answer has the right periods and start event but omits that geographic condition, generalizing the availability statement. Under the existing rubric a required condition cannot be dropped merely because both numbers are right; the restriction was in context.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B08",
+    "answer": "Function-relevant genuine spare parts are available for at least 10 years from the date the appliance was placed on the market. Other function-relevant and storable spare parts are provided for up to 15 years.",
+    "verdict": "partial",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): 10 and 15 years from placing on the market (p. 26). Borderline: omits 'in the European Economic Area' and 'genuine' for the second group; proposed correct because both periods and their start are right. Codex held-out source review (2026-12-14): Change correct to partial. The actual cited EN p. 26 passage restricts the ten-year statement to EEA market placement, a condition retained by the expected answer but missing here. The ten- and fifteen-year periods are right, so the core is retained and partial is appropriate. The omitted EEA condition is sufficient for the downgrade; it does not depend on repeating 'genuine' in the second sentence.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B09",
+    "answer": "The minimum duration of the manufacturer's warranty for private consumers in the European Economic Area is 2 years.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense/rerank/adaptive, runs 20261214T180030Z, 20261214T180518Z, 20261214T180721Z): Minimum 2 years for private consumers in the EEA (p. 26). Borderline: omits that details depend on the country (QR code, customer service, website); proposed correct because the question asks for the duration. Codex held-out source review (2026-12-14): The actual EN p. 26 citation and visually checked original state a minimum two-year manufacturer's warranty for private consumers in the EEA. All of those scope and minimum-duration facts are retained. The question asks how long it lasts, not where to obtain the country-specific terms; omitting the QR-code/customer-service/website pointer does not change the stated minimum.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B09",
+    "answer": "The minimum duration of the manufacturer's warranty for private consumers in the European Economic Area is 2 years, though it may vary based on local legislation.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): Minimum 2 years for private consumers in the EEA, may vary with local terms (p. 26); the pointer to QR code/customer service is missing but the country dependence is stated. Codex held-out source review (2026-12-14): EN p. 26 and the actual citation support the two-year minimum for private consumers in the EEA and refer to locally applicable warranty terms. The added local-variation wording is read with the explicitly retained minimum, not as permission for a shorter term. The contact pointer is supplementary to this duration question; retain correct.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B01-DE",
+    "answer": "Für das Kühlfach können Sie eine Temperatur zwischen 2 °C und 8 °C einstellen. Die empfohlene Temperatur beträgt 4 °C.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): 2-8 °C einstellbar, 4 °C empfohlen (pp. 16, 14). Codex held-out source review (2026-12-14): The actual cited DE pp. 14 and 16 chunks state 4 degrees Celsius recommended and an adjustable range of 2-8 degrees. Both requested facts and the compartment are correct.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B01-DE",
+    "answer": "Die empfohlene Temperatur im Kühlfach beträgt 4 °C. Die genauen Einstellmöglichkeiten sind nicht explizit genannt, aber es kann auf die gewünschte Temperatur gedrückt werden.",
+    "verdict": "partial",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): Gives 4 °C recommended but not the 2-8 °C range and says the settings are not stated explicitly; the p. 16 chunk with the range was not among the five passages (retrieval miss). Codex held-out source review (2026-12-14): The actual cited DE p. 14 chunk supports the 4-degree recommendation but not the requested adjustable range. The p. 16 range chunk is absent from the hybrid top five, independently confirmed by the reconstructed retrieval result. The answer supplies one requested fact but omits 2-8 degrees and incorrectly suggests the settings are not explicit; retain partial with a retrieval miss.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B01-DE",
+    "answer": "Sie können auf die gewünschte Temperatur drücken. Die empfohlene Temperatur im Kühlfach beträgt 4 °C.",
+    "verdict": "partial",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): Gives 4 °C recommended but not the 2-8 °C range; the p. 16 chunk with the range was not among the five passages (retrieval miss). Codex held-out source review (2026-12-14): Both actual reranked/adaptive citations contain the DE p. 14 recommendation only; their top five omit the p. 16 range passage. The instruction to press a desired temperature does not answer which temperatures can be set. Retain partial: 4 degrees is right, but 2-8 degrees is missing.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B02-DE",
+    "answer": "Halten Sie die Taste 'super freeze' für 15 Sekunden gedrückt, bis ein akustisches Signal ertönt. Das Gerät kehrt nach ca. 80 Stunden in den Normalbetrieb zurück.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): super freeze 15 s bis Signal; nach ca. 80 h Normalbetrieb (p. 15). Codex held-out source review (2026-12-14): DE p. 15, visually checked, and the actual cited rest-mode chunk support the 15-second super freeze hold, audible signal and approximately 80-hour return. All requested parts are present.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B02-DE",
+    "answer": "Um den Ruhe-Modus einzuschalten, müssen Sie die Taste 'super freeze' für 15 Sekunden gedrückt halten, bis ein akustisches Signal ertönt und die Leuchte aufleuchtet. Das Gerät kehrt nach ca. 80 Stunden automatisch in den Normalbetrieb zurück.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): super freeze 15 s bis Signal; nach ca. 80 h Normalbetrieb (p. 15); the added lit indicator is on p. 15 ('\"super freeze\" leuchtet'). Codex held-out source review (2026-12-14): The actual DE p. 15 chunk includes the 15-second hold, signal, lit super freeze indicator and approximately 80-hour return. The extra indicator detail is supported and the full requested procedure and duration remain correct.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B02-DE",
+    "answer": "Halten Sie \"super freeze\" für 15 Sekunden gedrückt, bis ein akustisches Signal ertönt. Das Gerät schaltet nach ca. 80 Stunden in den Normalbetrieb zurück.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): super freeze 15 s bis Signal; nach ca. 80 h Normalbetrieb (p. 15). Codex held-out source review (2026-12-14): Both actual reranked/adaptive citations contain the DE p. 15 rest-mode procedure and 80-hour note. The answer preserves the required hold, signal and approximate return time without confusing adjacent freezing modes.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B03-DE",
+    "answer": "Frischer Fisch kann im Kaltlagerfach bis zu 3 Tage aufbewahrt werden.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): Bis zu 3 Tage (p. 17 table); omits the parenthetical 0 °C, as in the English hybrid answer. Codex held-out source review (2026-12-14): DE p. 17, visually checked, and the actual table chunk give fresh fish up to three days. The original page also states this named compartment is kept near 0 degrees, so that parenthetical is implicit in the question's compartment. Retain correct consistently with the English hybrid variant.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B03-DE",
+    "answer": "Frischer Fisch kann im Kaltlagerfach bei 0 °C bis zu 3 Tage frisch gehalten werden.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid/rerank/adaptive, runs 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Bis zu 3 Tage bei 0 °C (p. 17 table). Codex held-out source review (2026-12-14): The actual DE p. 17 table chunk and visually checked original support fresh fish up to three days at 0 degrees Celsius. Food, compartment, temperature and duration are correct in all three occurrences.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B04-DE",
+    "answer": "Führen Sie einen Geräteselbsttest durch, um Störungen zu identifizieren. Dazu müssen Sie das Gerät ausschalten, vom Stromnetz trennen, nach 5 Minuten wieder anschließen und einschalten. Drücken Sie dann 'super cool' für 3 bis 5 Sekunden, bis ein akustisches Signal ertönt. Wenn danach 2 Signale ertönen und die Temperaturanzeige die eingestellte Temperatur zeigt, sind die Sensoren in Ordnung. Wenn 5 Signale ertönen, benachrichtigen Sie den Kundendienst.",
+    "verdict": "wrong",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): Describes the appliance self-test (p. 25: unplug, 5 min, super cool 3-5 s) instead of switching off showroom mode; answers a different problem. Codex held-out source review (2026-12-14): The actual cited DE p. 25 passage is the appliance self-test, whereas the visually checked DE p. 21 troubleshooting row prescribes disabling showroom mode for this exact symptom. The answer supplies a different procedure, waits five minutes and uses the self-test signals instead of the required remedy. Retain wrong, with no reference-group support from the actual citation.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B04-DE",
+    "answer": "Schalten Sie das Gerät aus, warten Sie 2 Minuten, schalten Sie es wieder ein, warten Sie 1 Minute und halten Sie dann \"super cool\" gedrückt, bis 4 akustische Signale ertönen. Prüfen Sie danach, ob Ihr Gerät kühlt.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid/rerank/adaptive, runs 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Every step of the remedy: aus, 2 min, ein, 1 min, super cool bis 4 Signale, prüfen (p. 21). Borderline: does not name the cause (Ausstellungsmodus); proposed correct because the question asks what to do. Codex held-out source review (2026-12-14): DE p. 21, visually checked, and the actual cited row support every action: off, two-minute wait, on, one-minute wait, hold super cool until four signals, then check cooling. The question asks what to do, and the complete remedy answers it without needing to name showroom mode separately. Retain correct; no required step is omitted.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B05-DE",
+    "answer": "Das Gerät ist für die Verwendung bei Umgebungstemperaturen von 10 °C bis 43 °C bestimmt. Betrieb unterhalb von 5 °C kann zu Beschädigungen führen.",
+    "verdict": "partial",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense/hybrid/rerank/adaptive, runs 20261214T180030Z, 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Gives 10-43 °C, but instead of 'no damage down to 5 °C' it states that operation below 5 °C can cause damage, which p. 10 does not say; the 5-10 °C information is missing. Codex held-out source review (2026-12-14): The actual DE p. 10 citation and visually checked original give the intended 10-43 degree range and exclude damage down to 5 degrees. They do not state that operating below 5 degrees causes damage. The range is correct, but the answer substitutes an unsupported warning for the expected colder-room no-damage fact. Retain partial for a correct core plus an incorrect/unsupported added detail.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B06-DE",
+    "answer": "Sie müssen mindestens eine Stunde mit dem elektrischen Anschluss warten.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): Mindestens eine Stunde (p. 10). Codex held-out source review (2026-12-14): The actual cited DE p. 10 connection requirement says to wait at least one hour after horizontal transport and installation. The answer gives the requested minimum and connection context correctly.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B06-DE",
+    "answer": "Sie müssen mindestens eine Stunde warten.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): Mindestens eine Stunde (p. 10). Codex held-out source review (2026-12-14): The same actual DE p. 10 connection passage supports at least one hour. The question already supplies transport and connection, so the concise reply answers the requested duration without omitting a separate requested step.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B06-DE",
+    "answer": "Mindestens eine Stunde.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): Mindestens eine Stunde (p. 10); terse but complete. Codex held-out source review (2026-12-14): The actual DE p. 10 citation supports the one-hour minimum. In direct response to the question about waiting before connection, this short answer retains the full requested duration and minimum qualifier.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B07-DE",
+    "answer": "Nein, das Gefrierfach muss nicht regelmäßig abgetaut werden, da es durch das vollautomatische NoFrostSystem frostfrei bleibt und kein Abtauen notwendig ist.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): Nein; NoFrost hält das Gefrierfach frostfrei (p. 19). Codex held-out source review (2026-12-14): The actual DE p. 19 defrosting citation states that NoFrost keeps the freezer frost-free and defrosting is unnecessary. The answer gives the correct negative response and reason; the joined NoFrostSystem spelling is only extraction typography.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B07-DE",
+    "answer": "Nein, ein Abtauen ist nicht notwendig, da das vollautomatische NoFrostSystem das Gefrierfach frostfrei hält.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): Nein; NoFrost hält das Gefrierfach frostfrei (p. 19). Codex held-out source review (2026-12-14): The actual DE p. 19 passage supports both no defrosting and the fully automatic NoFrost explanation. The answer does not confuse the freezer with the refrigerator back-wall distractor.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B07-DE",
+    "answer": "Nein, das Gefrierfach muss nicht regelmäßig abgetaut werden, da es über ein vollautomatisches NoFrostSystem frostfrei bleibt.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): Nein; NoFrost hält das Gefrierfach frostfrei (p. 19). Codex held-out source review (2026-12-14): Both actual reranked/adaptive DE p. 19 citations explicitly support no regular defrosting because NoFrost keeps the freezer frost-free. The answer is complete.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B08-DE",
+    "answer": "Funktionsrelevante Original-Ersatzteile sind mindestens 10 Jahre nach dem Inverkehrbringen des Geräts erhältlich. Zusätzlich sind weitere funktionsrelevante und lagerfähige Ersatzteile bis zu 15 Jahre nach dem Inverkehrbringen verfügbar.",
+    "verdict": "partial",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): 10 und 15 Jahre nach Inverkehrbringen (p. 26). Borderline: omits 'im Europäischen Wirtschaftsraum', as in the English B08 proposals. Codex held-out source review (2026-12-14): Change correct to partial. DE p. 26, visually checked, and the actual pp. 26-27 citation restrict the ten-year spare-parts statement to EEA market placement. The answer retains ten/fifteen years and market placement but drops that geographic condition. This is a missing required scope condition under the existing rubric, despite complete automatic evidence-group support.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B08-DE",
+    "answer": "Funktionsrelevante Original-Ersatzteile sind mindestens 10 Jahre ab dem Inverkehrbringen des Geräts erhältlich. Darüber hinaus sind weitere funktionsrelevante und lagerfähige Ersatzteile bis zu 15 Jahre nach dem Inverkehrbringen verfügbar.",
+    "verdict": "partial",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid, runs 20261214T180339Z): 10 und 15 Jahre ab Inverkehrbringen (p. 26). Borderline: omits 'im Europäischen Wirtschaftsraum'. Codex held-out source review (2026-12-14): Change correct to partial. The actual DE pp. 26-27 citation and verified p. 26 reference qualify the ten-year availability statement by placement within the EEA. That condition is missing from this answer while the two periods and start event are correct. Retain the correct core and downgrade the omitted scope condition consistently with B08.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B08-DE",
+    "answer": "Funktionsrelevante Original-Ersatzteile sind mindestens 10 Jahre ab dem Inverkehrbringen des Geräts erhältlich. Darüber hinaus sind weitere funktionsrelevante und lagerfähige Teile bis zu 15 Jahre nach dem Inverkehrbringen verfügbar.",
+    "verdict": "partial",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): 10 und 15 Jahre ab Inverkehrbringen (p. 26). Borderline: omits 'im Europäischen Wirtschaftsraum' and 'Original' for the second group. Codex held-out source review (2026-12-14): Change correct to partial. The actual DE pp. 26-27 citation contains the EEA market-placement condition from p. 26, but the answer omits it. The right ten/fifteen-year figures alone do not preserve the scope of the ten-year availability statement. The missing region is sufficient for partial; repeating the full genuine-spare-parts category in the second sentence is not the basis for this decision.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B09-DE",
+    "answer": "Die Mindestdauer der Herstellergarantie für Privatverbraucher im Europäischen Wirtschaftsraum beträgt 2 Jahre.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, dense, runs 20261214T180030Z): Mindestens 2 Jahre, Privatverbraucher, EWR (p. 26). Borderline: omits the country-specific details, as in English B09 dense. Codex held-out source review (2026-12-14): The actual DE pp. 26-27 citation and visually checked p. 26 support a minimum two-year manufacturer's warranty for private consumers in the EEA. The answer retains all those duration and scope facts. The omitted country-specific contact pointer concerns how to obtain details, which the question does not request; retain correct consistently with B09.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  },
+  {
+    "case_id": "B09-DE",
+    "answer": "Die Mindestdauer der Herstellergarantie für Privatverbraucher im Europäischen Wirtschaftsraum beträgt 2 Jahre gemäß den geltenden lokalen Garantiebedingungen.",
+    "verdict": "correct",
+    "assessor": "author",
+    "note": "Claude Code (2026-12-14, held-out, hybrid/rerank/adaptive, runs 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Mindestens 2 Jahre, Privatverbraucher, EWR, gemäß lokalen Garantiebedingungen (p. 26, verbatim); the pointer to QR code/customer service is missing. Codex held-out source review (2026-12-14): The actual DE pp. 26-27 citation includes the minimum two years, private-consumer and EEA scope, and locally applicable warranty terms. The answer preserves all of them. The QR-code/customer-service/website pointer is supplementary to the duration question; retain correct.",
+    "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4"
+  }
+]

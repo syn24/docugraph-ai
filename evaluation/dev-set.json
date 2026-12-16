@@ -1,0 +1,1190 @@
+{
+  "split": "development",
+  "documents": [
+    {
+      "id": "samsung-g5-en",
+      "file": "BN81-22481A-01_WEB_G55T_EU_ENG_221130.0.pdf",
+      "sha256": "086bca82d9d2b3927ae9ddcd533761ebb977e082f5d4e9e054efe35aeb173505",
+      "language": "en",
+      "pages": 41
+    },
+    {
+      "id": "samsung-g5-de",
+      "file": "BN81-22481A-01_WEB_G55T_EU_DEU_221130.0.pdf",
+      "sha256": "c753be0d9bbed8166e01dc8101b25e1025c9333c3e9cd9a2f0c2647f54036737",
+      "language": "de",
+      "pages": 41
+    },
+    {
+      "id": "dell-p3421w-en",
+      "file": "dell-p3421w-monitor_User's-Guide_en-us.pdf",
+      "sha256": "dfe5a09d43d706f10e5be5627ae742520aa841b4f8828cfa9e5297aaf0f099c7",
+      "language": "en",
+      "pages": 75
+    },
+    {
+      "id": "dell-p3421w-de",
+      "file": "dell-p3421w-monitor_User's-Guide_de-de.pdf",
+      "sha256": "a099a0f9f416cf94dda2ee58b7fc74692b7f69205a4392de9ee9c56df1ccb859",
+      "language": "de",
+      "pages": 77
+    },
+    {
+      "id": "intel-nuc11pa-en",
+      "file": "NUC11PA_TechProdSpec.pdf",
+      "sha256": "95e02bac15d686837cbc12c2df89ab37da3a8c7aed01aaca02f43c5d6102f5d0",
+      "language": "en",
+      "pages": 45
+    }
+  ],
+  "cases": [
+    {
+      "id": "Q01",
+      "pair": "Q01",
+      "language": "en",
+      "question": "How do I connect the Samsung Odyssey G5 monitor to power and turn it on?",
+      "expected_answer": "Connect the power cable to the adapter, connect the adapter to the DC 19V port, plug into the outlet, then press the JOG button.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-en",
+              "page": 16,
+              "quote": "connect the AC/DC adapter to the DC 19V port"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q02",
+      "pair": "Q02",
+      "language": "en",
+      "question": "Does C27G5*T* support PBP?",
+      "expected_answer": "The manual lists PBP support only for C34G5*T*.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-en",
+              "page": 25,
+              "quote": "PBP (Supported model: C34G5*T*)"
+            },
+            {
+              "document": "samsung-g5-en",
+              "page": 13,
+              "quote": "Enables the PBP mode. ― C34G5*T* model only."
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "model_specific"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q03",
+      "pair": "Q03",
+      "language": "en",
+      "question": "What should I do if text becomes blurry when using PBP on the Samsung Odyssey G5?",
+      "expected_answer": "Set the PC screen to the recommended resolution.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-en",
+              "page": 25,
+              "quote": "text displayed on the PC screen looks blurry or corrupted"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "Q04",
+      "pair": "Q04",
+      "language": "en",
+      "question": "Why is the Samsung Odyssey G5 screen blank while the power LED blinks every 0.5–1 second?",
+      "expected_answer": "The monitor is in power-saving mode; press a keyboard key or move the mouse to restore the display.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-en",
+              "page": 32,
+              "quote": "the power LED blinks every 0.5 to 1 second"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "Q05",
+      "pair": "Q05",
+      "language": "en",
+      "question": "Why does an HDMI-DVI connection to the Samsung Odyssey G5 provide video but no sound?",
+      "expected_answer": "That connection does not provide sound; use HDMI or DisplayPort.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-en",
+              "page": 32,
+              "quote": "Sound cannot be heard if an HDMI-DVI cable is used"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "Q06",
+      "pair": "Q06",
+      "language": "en",
+      "question": "What is the display area of C32G5*T*?",
+      "expected_answer": "697.3 mm horizontally × 392.2 mm vertically.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-en",
+              "page": 34,
+              "quote": "697.3 mm (H) x 392.2 mm (V)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "model_specific",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q07",
+      "pair": "Q07",
+      "language": "en",
+      "question": "What storage temperature range is specified for the Samsung Odyssey G5 in Fahrenheit?",
+      "expected_answer": "−4 °F to 113 °F.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-en",
+              "page": 34,
+              "quote": "(-4 °F – 113 °F)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "extraction_loss"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q08",
+      "pair": "Q08",
+      "language": "en",
+      "question": "What maximum resolution and refresh rate are specified for C27G5*T* / C32G5*T*?",
+      "expected_answer": "2560 × 1440 at 144 Hz.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-en",
+              "page": 36,
+              "quote": "2560 x 1440 @ 144 Hz"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "model_specific",
+        "extraction_loss"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q09",
+      "pair": "Q09",
+      "language": "en",
+      "question": "What is the Samsung Odyssey G5 monitor's administrator Wi-Fi password?",
+      "expected_answer": "Report insufficient evidence: the manual provides no such information.",
+      "answerable": false,
+      "evidence": [],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "Q10",
+      "pair": "Q10",
+      "language": "en",
+      "question": "What is the exact input lag of C34G5*T* at 165 Hz?",
+      "expected_answer": "Report insufficient evidence: the manual does not provide that measurement.",
+      "answerable": false,
+      "evidence": [],
+      "distractors": [
+        {
+          "document": "samsung-g5-en",
+          "page": 19,
+          "quote": "Low Input Lag"
+        }
+      ],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "Q01-DE",
+      "pair": "Q01",
+      "language": "de",
+      "question": "Wie schließe ich den Samsung Odyssey G5 an die Stromversorgung an und schalte ihn ein?",
+      "expected_answer": "Netzkabel mit dem Netzteil verbinden, Netzteil an den Anschluss DC 19V anschließen, Netzkabel in die Steckdose stecken und die JOG-Taste drücken.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-de",
+              "page": 16,
+              "quote": "DC 19V-Anschluss an der Rückseite des Geräts"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q02-DE",
+      "pair": "Q02",
+      "language": "de",
+      "question": "Unterstützt das Modell C27G5*T* PBP?",
+      "expected_answer": "Laut Handbuch wird PBP nur vom Modell C34G5*T* unterstützt.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-de",
+              "page": 25,
+              "quote": "PBP (Unterstütztes Modell: C34G5*T*)"
+            },
+            {
+              "document": "samsung-g5-de",
+              "page": 13,
+              "quote": "Aktiviert den PBP-Modus. ― Nur Modell C34G5*T*."
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "model_specific"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q03-DE",
+      "pair": "Q03",
+      "language": "de",
+      "question": "Was soll ich tun, wenn Text bei Verwendung von PBP auf dem Samsung Odyssey G5 unscharf dargestellt wird?",
+      "expected_answer": "Die Bildschirmauflösung des PCs auf die empfohlene Auflösung einstellen.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-de",
+              "page": 25,
+              "quote": "Text verschwommen oder fehlerhaft aussieht"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "Q04-DE",
+      "pair": "Q04",
+      "language": "de",
+      "question": "Warum bleibt der Bildschirm des Samsung Odyssey G5 schwarz, während die Betriebs-LED alle 0,5 bis 1 Sekunde blinkt?",
+      "expected_answer": "Der Monitor befindet sich im Energiesparmodus. Eine Taste auf der Tastatur drücken oder die Maus bewegen.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-de",
+              "page": 32,
+              "quote": "die Netz-LED blinkt alle 0,5 bis 1 Sekunde"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "Q05-DE",
+      "pair": "Q05",
+      "language": "de",
+      "question": "Warum liefert eine HDMI-DVI-Verbindung zum Samsung Odyssey G5 ein Bild, aber keinen Ton?",
+      "expected_answer": "Diese Verbindung überträgt keinen Ton an den Monitor. Ein HDMI- oder DisplayPort-Kabel verwenden.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-de",
+              "page": 32,
+              "quote": "HDMI-DVI-Kabel verwendet wird, ist kein Ton zu hören"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "Q06-DE",
+      "pair": "Q06",
+      "language": "de",
+      "question": "Wie groß ist der Anzeigebereich des Modells C32G5*T*?",
+      "expected_answer": "697,3 mm horizontal × 392,2 mm vertikal.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-de",
+              "page": 34,
+              "quote": "697,3 mm (B) x 392,2 mm (V)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "model_specific",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q07-DE",
+      "pair": "Q07",
+      "language": "de",
+      "question": "Welchen Temperaturbereich nennt das Handbuch des Samsung Odyssey G5 für die Aufbewahrung in Fahrenheit?",
+      "expected_answer": "−4 °F bis 113 °F.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-de",
+              "page": 34,
+              "quote": "(-4 °F – 113 °F)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "extraction_loss"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q08-DE",
+      "pair": "Q08",
+      "language": "de",
+      "question": "Welche maximale Auflösung und Bildwiederholfrequenz sind für C27G5*T* / C32G5*T* angegeben?",
+      "expected_answer": "2560 × 1440 bei 144 Hz.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "samsung-g5-de",
+              "page": 36,
+              "quote": "2560 x 1440 bei 144 Hz"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "model_specific",
+        "extraction_loss"
+      ],
+      "verified": true
+    },
+    {
+      "id": "Q09-DE",
+      "pair": "Q09",
+      "language": "de",
+      "question": "Wie lautet das WLAN-Administratorpasswort des Samsung Odyssey G5?",
+      "expected_answer": "Das Handbuch enthält dazu keine Informationen; eine Wissenslücke melden.",
+      "answerable": false,
+      "evidence": [],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "Q10-DE",
+      "pair": "Q10",
+      "language": "de",
+      "question": "Wie hoch ist die genaue Eingabeverzögerung des C34G5*T* bei 165 Hz?",
+      "expected_answer": "Das Handbuch nennt diesen Messwert nicht; eine Wissenslücke melden.",
+      "answerable": false,
+      "evidence": [],
+      "distractors": [
+        {
+          "document": "samsung-g5-de",
+          "page": 19,
+          "quote": "Ger. Eingangsverz."
+        }
+      ],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "D01",
+      "pair": "D01",
+      "language": "en",
+      "question": "How much power can the Dell P3421W deliver to a notebook over USB-C, and what happens if the notebook needs more?",
+      "expected_answer": "Up to 65 W (USB Power Delivery). A notebook that needs more than 65 W and has a drained battery may not power up or charge from the monitor.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 31,
+              "quote": "delivers up to 65 W of power"
+            },
+            {
+              "document": "dell-p3421w-en",
+              "page": 13,
+              "quote": "Power Delivery PD up to 65 W"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 31,
+              "quote": "If your notebook requires more than 65 W"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "multi_passage"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D02",
+      "pair": "D02",
+      "language": "en",
+      "question": "What ambient temperature is the Dell P3421W specified for during operation?",
+      "expected_answer": "0 °C to 40 °C (32 °F to 104 °F).",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 18,
+              "quote": "Operating 0°C to 40°C (32°F to 104°F)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D03",
+      "pair": "D03",
+      "language": "en",
+      "question": "How do I run the built-in diagnostics of the Dell P3421W?",
+      "expected_answer": "Make sure the screen is clean; move and hold the joystick up/down/left/right for about 4 seconds until a pop-up menu appears; select the Diagnostic icon and press the joystick (a gray test pattern appears); inspect the screen, pressing the joystick to step through the red, green, blue, black, white and text patterns; press the joystick to end the program.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 67,
+              "quote": "Move and hold the joystick up/down/left/right for about 4 seconds"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 68,
+              "quote": "Move the joystick to highlight the Diagnostic icon"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps",
+        "multi_passage"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D04",
+      "pair": "D04",
+      "language": "en",
+      "question": "The Dell P3421W shows nothing after I connect it with a DisplayPort cable. Which setting can I change, and how?",
+      "expected_answer": "Switch the DisplayPort setting from the factory default DP1.2 to DP1.1: open the Menu Launcher and the OSD main menu, go to Input Source, highlight DP, press and hold the joystick for about 10 seconds until the DisplayPort configuration message appears, then select Yes.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 29,
+              "quote": "change the settings to DP1.1"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 29,
+              "quote": "the DisplayPort configuration message appears"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D05",
+      "pair": "D05",
+      "language": "en",
+      "question": "The joystick of my Dell P3421W no longer opens the menu. How do I unlock it?",
+      "expected_answer": "The controls may be locked: move and hold the joystick up/down/left/right for 4 seconds, then press the joystick to confirm and close the pop-up menu.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 50,
+              "quote": "To unlock, move and hold the joystick"
+            },
+            {
+              "document": "dell-p3421w-en",
+              "page": 72,
+              "quote": "Check whether the OSD menu is locked"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "multi_passage"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D06",
+      "pair": "D06",
+      "language": "en",
+      "question": "Which video inputs does the Dell P3421W have?",
+      "expected_answer": "One DisplayPort 1.2 and one HDMI 2.0 port (both HDCP 2.3), and one USB Type-C upstream port with DisplayPort 1.2 Alternate Mode.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 13,
+              "quote": "1 x HDMI port version 2.0 (HDCP 2.3)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D07",
+      "pair": "D07",
+      "language": "en",
+      "question": "I want to mount the Dell P3421W on a wall. Which screws does the VESA mount use, and how heavy is the monitor without the stand?",
+      "expected_answer": "M4 × 10 mm screws; 6.7 kg (14.85 lb) without stand assembly and cables.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 34,
+              "quote": "Screw dimension: M4 x 10 mm"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-en",
+              "page": 17,
+              "quote": "6.7 kg (14.85 lb)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "multi_passage",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D08",
+      "pair": "D08",
+      "language": "en",
+      "question": "How long is the warranty period of the Dell P3421W?",
+      "expected_answer": "Report insufficient evidence: the guide does not state a warranty period.",
+      "answerable": false,
+      "evidence": [],
+      "distractors": [
+        {
+          "document": "dell-p3421w-en",
+          "page": 54,
+          "quote": "check your warranty status"
+        }
+      ],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "D01-DE",
+      "pair": "D01",
+      "language": "de",
+      "question": "Wie viel Leistung kann der Dell P3421W über USB-C an ein Notebook abgeben, und was passiert, wenn das Notebook mehr braucht?",
+      "expected_answer": "Bis zu 65 W (USB Power Delivery). Braucht das Notebook mehr als 65 W und ist der Akku leer, lässt es sich über den Monitor möglicherweise nicht einschalten oder aufladen.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 32,
+              "quote": "bietet bis zu 65 W Leistung"
+            },
+            {
+              "document": "dell-p3421w-de",
+              "page": 14,
+              "quote": "Stromversorgung PD bis zu 65 W"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 32,
+              "quote": "mehr als 65 W Leistung für den Betrieb benötigt"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "multi_passage"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D02-DE",
+      "pair": "D02",
+      "language": "de",
+      "question": "Für welche Umgebungstemperatur ist der Dell P3421W im Betrieb ausgelegt?",
+      "expected_answer": "0 °C bis 40 °C (32 °F bis 104 °F).",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 19,
+              "quote": "Im Betrieb 0°C bis 40°C (32°F bis 104°F)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D03-DE",
+      "pair": "D03",
+      "language": "de",
+      "question": "Wie starte ich die eingebaute Selbstdiagnose des Dell P3421W?",
+      "expected_answer": "Bildschirm säubern; den Joystick nach oben/unten/links/rechts bewegen und etwa 4 Sekunden halten, bis ein Einblendmenü erscheint; das Diagnose-Symbol markieren und den Joystick drücken (graues Testmuster); den Bildschirm prüfen und mit dem Joystick durch die roten, grünen, blauen, schwarzen, weißen und Text-Testbilder schalten; mit dem Joystick das Programm beenden.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 68,
+              "quote": "etwa 4 Sekunden lang gedrückt, bis ein Einblendmenü erscheint"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 69,
+              "quote": "um das Diagnose Symbol zu markieren"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps",
+        "multi_passage"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D04-DE",
+      "pair": "D04",
+      "language": "de",
+      "question": "Der Dell P3421W zeigt nach dem Anschluss mit einem DisplayPort-Kabel kein Bild. Welche Einstellung kann ich ändern, und wie?",
+      "expected_answer": "Die DisplayPort-Einstellung von der Standardeinstellung DP1.2 auf DP1.1 umstellen: Menüstarter und OSD-Hauptmenü öffnen, Eingabe-Quelle wählen, DP markieren, den Joystick etwa 10 Sekunden gedrückt halten, bis die DisplayPort-Konfigurationsmeldung erscheint, dann Ja wählen.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 30,
+              "quote": "um die Einstellungen auf DP1.1 zu ändern"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 30,
+              "quote": "bis die DisplayPort Konfigurationsmeldung angezeigt wird"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D05-DE",
+      "pair": "D05",
+      "language": "de",
+      "question": "Mit dem Joystick meines Dell P3421W lässt sich das Menü nicht mehr öffnen. Wie entsperre ich ihn?",
+      "expected_answer": "Die Bedienelemente sind möglicherweise gesperrt: den Joystick nach oben/unten/links/rechts bewegen und 4 Sekunden halten, dann den Joystick drücken, um zu bestätigen und das Einblendmenü zu schließen.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 51,
+              "quote": "Zum Entsperren bewegen den Joystick"
+            },
+            {
+              "document": "dell-p3421w-de",
+              "page": 74,
+              "quote": "Prüfen Sie, ob das OSD-Menü gesperrt ist"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "multi_passage"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D06-DE",
+      "pair": "D06",
+      "language": "de",
+      "question": "Welche Videoeingänge hat der Dell P3421W?",
+      "expected_answer": "Einen DisplayPort 1.2 und einen HDMI-2.0-Anschluss (beide HDCP 2.3) sowie einen USB-Type-C-Upstream-Port mit DisplayPort-1.2-Wechselmodus.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 14,
+              "quote": "1 x HDMI Port Version 2.0 (HDCP 2.3)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D07-DE",
+      "pair": "D07",
+      "language": "de",
+      "question": "Ich möchte den Dell P3421W an der Wand montieren. Welche Schrauben braucht die VESA-Halterung, und wie schwer ist der Monitor ohne Ständer?",
+      "expected_answer": "Schrauben M4 × 10 mm; 6,7 kg (14,85 lb) ohne montierten Ständer und ohne Kabel.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 35,
+              "quote": "Schraubenabmessung: M4 x 10 mm"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "dell-p3421w-de",
+              "page": 18,
+              "quote": "6,7 kg (14,85 lb)"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "multi_passage",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "D08-DE",
+      "pair": "D08",
+      "language": "de",
+      "question": "Wie lange gilt die Garantie für den Dell P3421W?",
+      "expected_answer": "Wissenslücke melden: Das Handbuch nennt keine Garantiedauer.",
+      "answerable": false,
+      "evidence": [],
+      "distractors": [
+        {
+          "document": "dell-p3421w-de",
+          "page": 55,
+          "quote": "Ihren Garantiestatus"
+        }
+      ],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "N01",
+      "pair": "N01",
+      "language": "en",
+      "question": "What processor does the NUC11PA i7 version use, and what are its base and turbo frequencies?",
+      "expected_answer": "Intel Core i7-1165G7 (quad-core, 8 threads, 12 MB cache): 2.80 GHz base, 4.70 GHz turbo, up to 28 W TDP.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 15,
+              "quote": "2.80 GHz base frequency, 4.70 GHz turbo frequency"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "model_specific"
+      ],
+      "verified": true
+    },
+    {
+      "id": "N02",
+      "pair": "N02",
+      "language": "en",
+      "question": "How much memory does the NUC11PA support, and which type?",
+      "expected_answer": "Up to 64 GB in two 260-pin DDR4 SO-DIMM sockets (1.2 V, DDR4-3200, non-ECC; 64 GB with 16 Gb memory technology).",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 15,
+              "quote": "Support for up to 64 GB of system memory"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table"
+      ],
+      "verified": true
+    },
+    {
+      "id": "N03",
+      "pair": "N03",
+      "language": "en",
+      "question": "How do I open the Power Button Menu of the NUC?",
+      "expected_answer": "With the system in S4/S5 (not G3), press and hold the power button for 3 seconds; when the power button LED starts blinking, release it before the 4-second shutdown override. The menu then offers hotkeys such as F2 (BIOS Setup), F4 (BIOS Recovery), F7 (Update BIOS) and F10 (Boot Menu).",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 42,
+              "quote": "pushes the power button and holds it down for 3 seconds"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps"
+      ],
+      "verified": true
+    },
+    {
+      "id": "N04",
+      "pair": "N04",
+      "language": "en",
+      "question": "How can I recover the NUC's BIOS from a USB flash drive?",
+      "expected_answer": "A USB flash drive can be used (it does not need to be bootable) with an NTFS (not sparse, compressed or encrypted), FAT32 or EXT file system. Put the matching .CAP recovery file in the \\EFI\\Intel folder and choose F4 BIOS Recovery in the Power Button Menu; recovery starts after 20 seconds unless cancelled with Esc.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 41,
+              "quote": "Supported file systems for BIOS recovery"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 42,
+              "quote": "search for a matching .CAP file from the \\EFI\\Intel folder"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "multi_passage"
+      ],
+      "verified": true
+    },
+    {
+      "id": "N05",
+      "pair": "N05",
+      "language": "en",
+      "question": "Up to which ambient temperature may the NUC kit be operated?",
+      "expected_answer": "0 °C to +35 °C. Processor performance may drop in the top 5 °C of that range, and above 35 °C further thermal testing is required.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 39,
+              "quote": "NUC Kit* 0 °C to +35 °C"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "table",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "N06",
+      "pair": "N06",
+      "language": "en",
+      "question": "How long can a BIOS Supervisor password be, and which characters are allowed?",
+      "expected_answer": "Up to 20 characters: A–Z, a–z, 0–9 and special characters.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 44,
+              "quote": "Passwords may be up to 20 characters in length"
+            }
+          ]
+        }
+      ],
+      "distractors": [
+        {
+          "document": "intel-nuc11pa-en",
+          "page": 43,
+          "quote": "Passwords may be up to 32 characters in length"
+        }
+      ],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "N07",
+      "pair": "N07",
+      "language": "en",
+      "question": "Does the NUC11PAHi7 have a wireless charging lid?",
+      "expected_answer": "No. The Wireless Charging lid ships only with the NUC11PAQ models; the NUC11PAH kits are HDD-capable kits without it.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 7,
+              "quote": "RNUC11PAHi7000 HDD-capable kit with power adapter"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 16,
+              "quote": "NUC11PAQx ship with a Wireless Charging lid attached"
+            },
+            {
+              "document": "intel-nuc11pa-en",
+              "page": 23,
+              "quote": "NUC11PAQ[x] features a Wireless Charging lid"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "model_specific",
+        "multi_passage"
+      ],
+      "verified": true
+    },
+    {
+      "id": "N08",
+      "pair": "N08",
+      "language": "en",
+      "question": "How loud is the NUC's fan under full load (in dB)?",
+      "expected_answer": "Report insufficient evidence: the specification gives no noise or acoustic values.",
+      "answerable": false,
+      "evidence": [],
+      "distractors": [
+        {
+          "document": "intel-nuc11pa-en",
+          "page": 16,
+          "quote": "Fan speed control"
+        },
+        {
+          "document": "intel-nuc11pa-en",
+          "page": 36,
+          "quote": "Processor fan 1 A"
+        }
+      ],
+      "tags": [],
+      "verified": true
+    }
+  ]
+}

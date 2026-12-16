@@ -1,0 +1,527 @@
+{
+  "split": "held-out",
+  "documents": [
+    {
+      "id": "bosch-kgn-en",
+      "file": "held-out/9002003846_B.pdf",
+      "sha256": "dd84b70fcb3a3474c3bfb3c511d18fb2c59a2913f6725df43e67444bf655603f",
+      "language": "en",
+      "pages": 28
+    },
+    {
+      "id": "bosch-kgn-de",
+      "file": "held-out/9002003608_B.pdf",
+      "sha256": "411e0fdabe65ebcaa70b49bccabf4e7bc3e10ec1ddfd035aa6f4f68e75a632cb",
+      "language": "de",
+      "pages": 28
+    }
+  ],
+  "cases": [
+    {
+      "id": "B01",
+      "pair": "B01",
+      "language": "en",
+      "question": "Which temperatures can I set for the refrigerator compartment, and what is recommended?",
+      "expected_answer": "2 °C to 8 °C; 4 °C is recommended.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 16,
+              "quote": "The temperature can be set from 2 °C to 8 °C"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 14,
+              "quote": "recommended temperature in the refrigerator compartment is 4 °C"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "multi_passage",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B02",
+      "pair": "B02",
+      "language": "en",
+      "question": "How do I switch on rest mode, and when does the appliance return to normal mode?",
+      "expected_answer": "Press and hold \"super freeze\" for 15 seconds until an audible signal sounds; after about 80 hours the appliance switches back to normal mode.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 15,
+              "quote": "Press and hold super freeze for 15 seconds until an audible signal"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B03",
+      "pair": "B03",
+      "language": "en",
+      "question": "How long can fresh fish be kept in the cold storage compartment?",
+      "expected_answer": "Up to 3 days (at 0 °C).",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 17,
+              "quote": "Fresh fish, seafood up to 3 days"
+            }
+          ]
+        }
+      ],
+      "distractors": [
+        {
+          "document": "bosch-kgn-en",
+          "page": 18,
+          "quote": "Shelf life of frozen food at"
+        }
+      ],
+      "tags": [
+        "table"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B04",
+      "pair": "B04",
+      "language": "en",
+      "question": "The fridge is not cooling, although the displays and the light are on. What can I do?",
+      "expected_answer": "Showroom mode is switched on: switch the appliance off, wait 2 minutes, switch it back on, wait 1 minute, then press and hold \"super cool\" until 4 audible signals have sounded; check after a short time whether it cools.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 21,
+              "quote": "Showroom mode is switched on"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B05",
+      "pair": "B05",
+      "language": "en",
+      "question": "At which room temperatures may the appliance be operated?",
+      "expected_answer": "It is intended for ambient temperatures of 10 °C to 43 °C; at colder room temperatures it is not damaged down to 5 °C.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 10,
+              "quote": "intended for use at ambient temperatures of 10 °C to 43 °C"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B06",
+      "pair": "B06",
+      "language": "en",
+      "question": "The appliance was transported lying down. How long should I wait before plugging it in?",
+      "expected_answer": "At least one hour after transport and installation.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 10,
+              "quote": "wait at least one hour before connecting"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "B07",
+      "pair": "B07",
+      "language": "en",
+      "question": "Do I need to defrost the freezer compartment regularly?",
+      "expected_answer": "No. The fully automatic NoFrost system keeps the freezer compartment frost-free; defrosting is not required.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 19,
+              "quote": "Defrosting is not required"
+            }
+          ]
+        }
+      ],
+      "distractors": [
+        {
+          "document": "bosch-kgn-en",
+          "page": 22,
+          "quote": "A layer of frost forms"
+        }
+      ],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "B08",
+      "pair": "B08",
+      "language": "en",
+      "question": "For how long are spare parts available?",
+      "expected_answer": "Function-relevant genuine spare parts for at least 10 years, and other function-relevant, storable genuine spare parts for up to 15 years, from when the appliance was placed on the market in the European Economic Area.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 26,
+              "quote": "of at least 10 years from the date"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "B09",
+      "pair": "B09",
+      "language": "en",
+      "question": "How long is the manufacturer's warranty?",
+      "expected_answer": "At least 2 years for private consumers in the European Economic Area; details depend on the country (QR code on the enclosed document, customer service or website).",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-en",
+              "page": 26,
+              "quote": "European Economic Area is 2 years"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "B10",
+      "pair": "B10",
+      "language": "en",
+      "question": "What is the appliance's annual energy consumption in kWh?",
+      "expected_answer": "Report insufficient evidence: the manual gives no consumption value; it refers to the rating plate, the energy label and the EPREL database.",
+      "answerable": false,
+      "evidence": [],
+      "distractors": [
+        {
+          "document": "bosch-kgn-en",
+          "page": 27,
+          "quote": "EPREL product database"
+        },
+        {
+          "document": "bosch-kgn-en",
+          "page": 9,
+          "quote": "Energy label"
+        }
+      ],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "B01-DE",
+      "pair": "B01",
+      "language": "de",
+      "question": "Welche Temperaturen kann ich für das Kühlfach einstellen, und welche wird empfohlen?",
+      "expected_answer": "2 °C bis 8 °C; empfohlen sind 4 °C.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 16,
+              "quote": "Die Temperatur ist von 2 °C bis 8 °C einstellbar"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 14,
+              "quote": "Kühlfach beträgt 4 °C"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "multi_passage",
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B02-DE",
+      "pair": "B02",
+      "language": "de",
+      "question": "Wie schalte ich den Ruhe-Modus ein, und wann kehrt das Gerät in den Normalbetrieb zurück?",
+      "expected_answer": "\"super freeze\" 15 Sekunden gedrückt halten, bis ein akustisches Signal ertönt; nach ca. 80 Stunden schaltet das Gerät auf Normalbetrieb.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 15,
+              "quote": "super freeze 15 Sekunden gedrückt halten, bis ein akustisches Signal"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B03-DE",
+      "pair": "B03",
+      "language": "de",
+      "question": "Wie lange kann ich frischen Fisch im Kaltlagerfach aufbewahren?",
+      "expected_answer": "Bis 3 Tage (bei 0 °C).",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 17,
+              "quote": "Frischer Fisch, Meeresfrüchte"
+            }
+          ]
+        }
+      ],
+      "distractors": [
+        {
+          "document": "bosch-kgn-de",
+          "page": 18,
+          "quote": "Haltbarkeit des Gefrierguts"
+        }
+      ],
+      "tags": [
+        "table"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B04-DE",
+      "pair": "B04",
+      "language": "de",
+      "question": "Der Kühlschrank kühlt nicht, obwohl Anzeigen und Licht an sind. Was kann ich tun?",
+      "expected_answer": "Der Ausstellungsmodus ist eingeschaltet: Gerät ausschalten, 2 Minuten warten, wieder einschalten, 1 Minute warten und dann \"super cool\" gedrückt halten, bis 4 akustische Signale ertönt sind; nach kurzer Zeit prüfen, ob das Gerät kühlt.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 21,
+              "quote": "Ausstellungsmodus ist eingeschaltet"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "steps"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B05-DE",
+      "pair": "B05",
+      "language": "de",
+      "question": "Bei welchen Raumtemperaturen darf das Gerät betrieben werden?",
+      "expected_answer": "Es ist für Umgebungstemperaturen von 10 °C bis 43 °C bestimmt; bei kälteren Raumtemperaturen wird es bis 5 °C nicht beschädigt.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 10,
+              "quote": "Umgebungstemperaturen von 10 °C bis 43 °C"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [
+        "cross_document"
+      ],
+      "verified": true
+    },
+    {
+      "id": "B06-DE",
+      "pair": "B06",
+      "language": "de",
+      "question": "Das Gerät wurde liegend transportiert. Wie lange muss ich warten, bevor ich es anschließe?",
+      "expected_answer": "Mindestens eine Stunde nach Transport und Aufstellen.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 10,
+              "quote": "mindestens eine Stunde mit dem elektrischen Anschluss warten"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "B07-DE",
+      "pair": "B07",
+      "language": "de",
+      "question": "Muss ich das Gefrierfach regelmäßig abtauen?",
+      "expected_answer": "Nein. Das vollautomatische NoFrost-System hält das Gefrierfach frostfrei; Abtauen ist nicht notwendig.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 19,
+              "quote": "Ein Abtauen ist nicht notwendig"
+            }
+          ]
+        }
+      ],
+      "distractors": [
+        {
+          "document": "bosch-kgn-de",
+          "page": 22,
+          "quote": "Rückwand"
+        }
+      ],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "B08-DE",
+      "pair": "B08",
+      "language": "de",
+      "question": "Wie lange sind Ersatzteile erhältlich?",
+      "expected_answer": "Funktionsrelevante Original-Ersatzteile mindestens 10 Jahre, weitere funktionsrelevante und lagerfähige Original-Ersatzteile bis zu 15 Jahre ab dem Inverkehrbringen des Geräts im Europäischen Wirtschaftsraum.",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 26,
+              "quote": "von mindestens 10 Jahren ab dem"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "B09-DE",
+      "pair": "B09",
+      "language": "de",
+      "question": "Wie lange gilt die Herstellergarantie?",
+      "expected_answer": "Mindestens 2 Jahre für Privatverbraucher im Europäischen Wirtschaftsraum; Einzelheiten hängen vom Land ab (QR-Code auf dem beiliegenden Dokument, Kundendienst oder Website).",
+      "answerable": true,
+      "evidence": [
+        {
+          "any_of": [
+            {
+              "document": "bosch-kgn-de",
+              "page": 26,
+              "quote": "Wirtschaftsraum beträgt 2 Jahre"
+            }
+          ]
+        }
+      ],
+      "distractors": [],
+      "tags": [],
+      "verified": true
+    },
+    {
+      "id": "B10-DE",
+      "pair": "B10",
+      "language": "de",
+      "question": "Wie hoch ist der jährliche Energieverbrauch des Geräts in kWh?",
+      "expected_answer": "Wissenslücke melden: Das Handbuch nennt keinen Verbrauchswert; es verweist auf Typenschild, Energielabel und die EPREL-Datenbank.",
+      "answerable": false,
+      "evidence": [],
+      "distractors": [
+        {
+          "document": "bosch-kgn-de",
+          "page": 27,
+          "quote": "EU-Produktdatenbank EPREL"
+        },
+        {
+          "document": "bosch-kgn-de",
+          "page": 10,
+          "quote": "Energielabel"
+        }
+      ],
+      "tags": [],
+      "verified": true
+    }
+  ]
+}
