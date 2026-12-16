@@ -1,0 +1,2758 @@
+{
+ "run_id": "20261216T153355Z-held-out",
+ "started_at": "2026-12-16T15:33:55.054915Z",
+ "finished_at": "2026-12-16T15:35:47.303602Z",
+ "split": "held-out",
+ "eval_set": "evaluation/held-out/held-out-set.json",
+ "eval_set_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+ "case_filter": null,
+ "git_commit": "4ea9e5f7d0d213c2271b2b5a9af9dbc50dfb69eb",
+ "git_dirty": false,
+ "config": {
+  "retrieval": "hybrid",
+  "retrieval_limit": 5,
+  "hybrid_candidates": 20,
+  "rerank_model": "mmarco-mMiniLMv2-L12-H384-v1",
+  "rerank_weights_sha256": "5daeca2481a76b5976a2bdc32f0a78532b6716da4f8cd3ff59460ef8d2f359b4",
+  "rerank_candidates": 10,
+  "rerank_max_tokens": 512,
+  "adaptive_search": true,
+  "search_scope": "case_language",
+  "embedding_model": "multilingual-e5-small",
+  "embedding_dimension": 384,
+  "embedding_weights_sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+  "embedding_passage_prefix": "passage: ",
+  "embedding_query_prefix": "query: ",
+  "chunk_max_tokens": 384,
+  "context_max_tokens": 4000,
+  "answer_model": "qwen3.5:4b",
+  "answer_model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "answer_model_runner": "llamacpp",
+  "num_ctx": 8192,
+  "num_predict": 512,
+  "temperature": 0.1,
+  "seed": 42,
+  "qdrant_collection": "chunks-public-held-out-evaluation",
+  "import_config_sha256": "7e2eb34bb8298590eb58cb1fe3b560d7d0febe2d8ce6af2e3250c9f7ed6dc1ad",
+  "answer_model_fresh_start": true,
+  "answer_model_fresh_per_case": true
+ },
+ "environment": {
+  "python": "3.13.15",
+  "os": "Windows 11",
+  "packages": {
+   "docling": "2.132.0",
+   "docling-core": "2.99.0",
+   "sentence-transformers": "6.1.0",
+   "transformers": "5.18.0",
+   "torch": "2.14.1",
+   "qdrant-client": "1.19.1",
+   "httpx": "0.28.1"
+  },
+  "ollama_version": "0.40.22",
+  "qdrant_version": "1.19.1"
+ },
+ "documents": [
+  {
+   "eval_id": "bosch-kgn-en",
+   "file": "held-out/9002003846_B.pdf",
+   "sha256": "dd84b70fcb3a3474c3bfb3c511d18fb2c59a2913f6725df43e67444bf655603f",
+   "language": "en",
+   "pages": 28,
+   "document_id": "61a9df10-9d24-4f1c-abfa-7858f80fb420",
+   "imported_at": "2026-12-16T15:27:17.494026Z",
+   "chunks": 127
+  },
+  {
+   "eval_id": "bosch-kgn-de",
+   "file": "held-out/9002003608_B.pdf",
+   "sha256": "411e0fdabe65ebcaa70b49bccabf4e7bc3e10ec1ddfd035aa6f4f68e75a632cb",
+   "language": "de",
+   "pages": 28,
+   "document_id": "68000e0a-0778-4ac1-b9ed-6f8529fea3e9",
+   "imported_at": "2026-12-16T15:27:49.623628Z",
+   "chunks": 127
+  }
+ ],
+ "cases": [
+  {
+   "case_id": "B01",
+   "language": "en",
+   "question": "Which temperatures can I set for the refrigerator compartment, and what is recommended?",
+   "expected_answer": "2 °C to 8 °C; 4 °C is recommended.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 4.331207000002905,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "You can set the temperature for the refrigerator compartment from 2 °C to 8 °C. The recommended temperature is 4 °C.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "5ba525af-9102-5a19-b352-edbfdb0d389b",
+     "document": "bosch-kgn-en",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "1503e06c-32a3-5159-abcf-0f0c5b72c2e6",
+     "document": "bosch-kgn-en",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "30ff3e32-3f7d-5af5-8324-2bfb153a33bb",
+     "document": "bosch-kgn-en",
+     "pages": [
+      16
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 4,
+     "chunk_id": "d4947766-b4b3-558f-adb1-c91f6f441172",
+     "document": "bosch-kgn-en",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "808a081c-f460-5bef-bd1b-22e3b942608f",
+     "document": "bosch-kgn-en",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.4271952000053716,
+   "generation_seconds": 3.8975302999970154,
+   "load_seconds": 2.8516444,
+   "prompt_tokens": 539,
+   "output_tokens": 69,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B01",
+    "language": "en",
+    "tags": [
+     "multi_passage",
+     "cross_document"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     3,
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B01",
+    "language": "en",
+    "tags": [
+     "multi_passage",
+     "cross_document"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "You can set the temperature for the refrigerator compartment from 2 °C to 8 °C. The recommended temperature is 4 °C.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B01",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "You can set the temperature for the refrigerator compartment from 2 °C to 8 °C. The recommended temperature is 4 °C.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, dense/rerank/adaptive, runs 20261214T180030Z, 20261214T180518Z, 20261214T180721Z): 2-8 °C and 4 °C recommended (pp. 16, 14). Codex held-out source review (2026-12-14): Both actual cited chunks, EN pp. 14 and 16, supply the recommended 4 degrees Celsius and the adjustable 2-8 degree range. Both requested facts, units and compartment identity are correct in all three occurrences."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "Which temperatures can I set for the refrigerator compartment, and what is recommended?",
+     "retrieved_chunk_ids": [
+      "5ba525af-9102-5a19-b352-edbfdb0d389b",
+      "1503e06c-32a3-5159-abcf-0f0c5b72c2e6",
+      "30ff3e32-3f7d-5af5-8324-2bfb153a33bb",
+      "d4947766-b4b3-558f-adb1-c91f6f441172",
+      "808a081c-f460-5bef-bd1b-22e3b942608f"
+     ],
+     "cited_chunk_ids": [
+      "30ff3e32-3f7d-5af5-8324-2bfb153a33bb",
+      "5ba525af-9102-5a19-b352-edbfdb0d389b"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.4271952000053716,
+     "generation_seconds": 3.8975302999970154,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B02",
+   "language": "en",
+   "question": "How do I switch on rest mode, and when does the appliance return to normal mode?",
+   "expected_answer": "Press and hold \"super freeze\" for 15 seconds until an audible signal sounds; after about 80 hours the appliance switches back to normal mode.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 4.42871500000183,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "To switch on rest mode, press and hold 'super freeze' for 15 seconds until an audible signal sounds. The appliance returns to normal mode after approximately 80 hours.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "abfe9724-b9b6-5ec4-9e1d-9a2717eb3770",
+     "document": "bosch-kgn-en",
+     "pages": [
+      15
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "1b6ca166-15e0-51ef-9417-4375cf834c0a",
+     "document": "bosch-kgn-en",
+     "pages": [
+      15
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "c5ca2bd7-eb44-5623-a212-372d48b174ed",
+     "document": "bosch-kgn-en",
+     "pages": [
+      15
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "b2fbcb33-898f-599a-b6e6-c528b886fdd9",
+     "document": "bosch-kgn-en",
+     "pages": [
+      15
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "e399b65a-f2ad-5d04-bf8d-710704a2b1f0",
+     "document": "bosch-kgn-en",
+     "pages": [
+      25
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.5236937000008766,
+   "generation_seconds": 3.9021577999956207,
+   "load_seconds": 2.7913733,
+   "prompt_tokens": 735,
+   "output_tokens": 71,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B02",
+    "language": "en",
+    "tags": [
+     "steps"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B02",
+    "language": "en",
+    "tags": [
+     "steps"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "To switch on rest mode, press and hold 'super freeze' for 15 seconds until an audible signal sounds. The appliance returns to normal mode after approximately 80 hours.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B02",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "To switch on rest mode, press and hold 'super freeze' for 15 seconds until an audible signal sounds. The appliance returns to normal mode after approximately 80 hours.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, dense/hybrid/rerank/adaptive, runs 20261214T180030Z, 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Hold super freeze 15 s until the signal; back to normal after about 80 h (p. 15). Codex held-out source review (2026-12-14): EN p. 15, visually checked, and the actual rest-mode chunk require holding super freeze for 15 seconds until the signal and state a return to normal after about 80 hours. Both requested parts are present in every occurrence; the 5-second automatic-freezing control and 54-hour manual-freezing duration are not confused with rest mode."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "How do I switch on rest mode, and when does the appliance return to normal mode?",
+     "retrieved_chunk_ids": [
+      "abfe9724-b9b6-5ec4-9e1d-9a2717eb3770",
+      "1b6ca166-15e0-51ef-9417-4375cf834c0a",
+      "c5ca2bd7-eb44-5623-a212-372d48b174ed",
+      "b2fbcb33-898f-599a-b6e6-c528b886fdd9",
+      "e399b65a-f2ad-5d04-bf8d-710704a2b1f0"
+     ],
+     "cited_chunk_ids": [
+      "abfe9724-b9b6-5ec4-9e1d-9a2717eb3770"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.5236937000008766,
+     "generation_seconds": 3.9021577999956207,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B03",
+   "language": "en",
+   "question": "How long can fresh fish be kept in the cold storage compartment?",
+   "expected_answer": "Up to 3 days (at 0 °C).",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 4.582485499995528,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Fresh fish can be stored for up to 3 days in the cold storage compartment at 0 °C.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "a9bb9cd7-0f17-5c8e-b115-5b2c660ee729",
+     "document": "bosch-kgn-en",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "93c84991-3926-5141-8e2e-7739dcfde9cd",
+     "document": "bosch-kgn-en",
+     "pages": [
+      18
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "808a081c-f460-5bef-bd1b-22e3b942608f",
+     "document": "bosch-kgn-en",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "13df8ea3-c695-5a47-aeb0-d4a1a52a5953",
+     "document": "bosch-kgn-en",
+     "pages": [
+      2,
+      3
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "30ff3e32-3f7d-5af5-8324-2bfb153a33bb",
+     "document": "bosch-kgn-en",
+     "pages": [
+      16
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.7092627000020002,
+   "generation_seconds": 3.870497700001579,
+   "load_seconds": 2.8010207,
+   "prompt_tokens": 1141,
+   "output_tokens": 56,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B03",
+    "language": "en",
+    "tags": [
+     "table"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": 2
+   },
+   "score": {
+    "case_id": "B03",
+    "language": "en",
+    "tags": [
+     "table"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Fresh fish can be stored for up to 3 days in the cold storage compartment at 0 °C.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B03",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Fresh fish can be stored for up to 3 days in the cold storage compartment at 0 °C.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, dense/rerank/adaptive, runs 20261214T180030Z, 20261214T180518Z, 20261214T180721Z): Up to 3 days at 0 °C (p. 17 table); frozen-fish distractor not used. Codex held-out source review (2026-12-14): The actual cited EN p. 17 table chunk and the visually checked original give fresh fish up to three days at 0 degrees Celsius. The answer retains the correct food, compartment, temperature and upper duration; it does not use the frozen-fish distractor."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "How long can fresh fish be kept in the cold storage compartment?",
+     "retrieved_chunk_ids": [
+      "a9bb9cd7-0f17-5c8e-b115-5b2c660ee729",
+      "93c84991-3926-5141-8e2e-7739dcfde9cd",
+      "808a081c-f460-5bef-bd1b-22e3b942608f",
+      "13df8ea3-c695-5a47-aeb0-d4a1a52a5953",
+      "30ff3e32-3f7d-5af5-8324-2bfb153a33bb"
+     ],
+     "cited_chunk_ids": [
+      "a9bb9cd7-0f17-5c8e-b115-5b2c660ee729"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.7092627000020002,
+     "generation_seconds": 3.870497700001579,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B04",
+   "language": "en",
+   "question": "The fridge is not cooling, although the displays and the light are on. What can I do?",
+   "expected_answer": "Showroom mode is switched on: switch the appliance off, wait 2 minutes, switch it back on, wait 1 minute, then press and hold \"super cool\" until 4 audible signals have sounded; check after a short time whether it cools.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 5.150634700003138,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "The issue might be caused by Showroom mode being switched on. To fix it: 1. Switch off the appliance. 2. Wait 2 minutes. 3. Switch the appliance back on. 4. Wait 1 minute and then press and hold 'super cool' until 4 audible signals have sounded. 5. After a short time, check whether your appliance is cooling.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "36f71aa6-5aea-587b-9969-b13895419fcc",
+     "document": "bosch-kgn-en",
+     "pages": [
+      21
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "e399b65a-f2ad-5d04-bf8d-710704a2b1f0",
+     "document": "bosch-kgn-en",
+     "pages": [
+      25
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "badff1f4-02f4-5a9a-9ada-4c21d45f53c3",
+     "document": "bosch-kgn-en",
+     "pages": [
+      13,
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "f970f50d-40f3-5212-b38f-6d0e0e31c01f",
+     "document": "bosch-kgn-en",
+     "pages": [
+      23
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "62b70042-edc4-540c-a6bd-4ad27f2f55d6",
+     "document": "bosch-kgn-en",
+     "pages": [
+      6
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.6742338999974891,
+   "generation_seconds": 4.473789299998316,
+   "load_seconds": 2.8066294,
+   "prompt_tokens": 1262,
+   "output_tokens": 115,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B04",
+    "language": "en",
+    "tags": [
+     "steps"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B04",
+    "language": "en",
+    "tags": [
+     "steps"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "The issue might be caused by Showroom mode being switched on. To fix it: 1. Switch off the appliance. 2. Wait 2 minutes. 3. Switch the appliance back on. 4. Wait 1 minute and then press and hold 'super cool' until 4 audible signals have sounded. 5. After a short time, check whether your appliance is cooling.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B04",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "The issue might be caused by Showroom mode being switched on. To fix it: 1. Switch off the appliance. 2. Wait 2 minutes. 3. Switch the appliance back on. 4. Wait 1 minute and then press and hold 'super cool' until 4 audible signals have sounded. 5. After a short time, check whether your appliance is cooling.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): Same steps as expected (p. 21); 'might be caused by' instead of 'is' does not change the remedy. Codex held-out source review (2026-12-14): The same EN p. 21 row and actual citation support showroom mode and the complete remedy. Saying the mode might be the cause is cautious wording and does not change or omit any action or timing."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "The fridge is not cooling, although the displays and the light are on. What can I do?",
+     "retrieved_chunk_ids": [
+      "36f71aa6-5aea-587b-9969-b13895419fcc",
+      "e399b65a-f2ad-5d04-bf8d-710704a2b1f0",
+      "badff1f4-02f4-5a9a-9ada-4c21d45f53c3",
+      "f970f50d-40f3-5212-b38f-6d0e0e31c01f",
+      "62b70042-edc4-540c-a6bd-4ad27f2f55d6"
+     ],
+     "cited_chunk_ids": [
+      "36f71aa6-5aea-587b-9969-b13895419fcc"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.6742338999974891,
+     "generation_seconds": 4.473789299998316,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B05",
+   "language": "en",
+   "question": "At which room temperatures may the appliance be operated?",
+   "expected_answer": "It is intended for ambient temperatures of 10 °C to 43 °C; at colder room temperatures it is not damaged down to 5 °C.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 4.493861700000707,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "The appliance is intended for use at ambient temperatures of 10 °C to 43 °C. It can also be operated at colder room temperatures up to 5 °C without damage.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "1d7edce7-0f7e-5e84-ab20-614bf250764d",
+     "document": "bosch-kgn-en",
+     "pages": [
+      9,
+      10
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "b3b4eb5b-7fb1-5d6b-b9f6-b599e2096a1f",
+     "document": "bosch-kgn-en",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "8b88c57a-ef79-59b4-82b0-0411d29838db",
+     "document": "bosch-kgn-en",
+     "pages": [
+      13
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "699d656b-cffe-5be9-98f3-4382f61fa4dd",
+     "document": "bosch-kgn-en",
+     "pages": [
+      9
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "d4947766-b4b3-558f-adb1-c91f6f441172",
+     "document": "bosch-kgn-en",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.5117183000038494,
+   "generation_seconds": 3.97957039999892,
+   "load_seconds": 2.8085125,
+   "prompt_tokens": 911,
+   "output_tokens": 74,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B05",
+    "language": "en",
+    "tags": [
+     "cross_document"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B05",
+    "language": "en",
+    "tags": [
+     "cross_document"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "The appliance is intended for use at ambient temperatures of 10 °C to 43 °C. It can also be operated at colder room temperatures up to 5 °C without damage.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B05",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "The appliance is intended for use at ambient temperatures of 10 °C to 43 °C. It can also be operated at colder room temperatures up to 5 °C without damage.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): 10-43 °C and no damage down to 5 °C (p. 10). Codex held-out source review (2026-12-14): The original EN p. 10 and actual cited pp. 9-10 chunk themselves use 'up to a room temperature of 5' for the colder-room no-damage statement. Retain correct because the answer preserves both stated facts and the source wording; do not reinterpret that wording as an independently supported guarantee below 5 degrees."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "At which room temperatures may the appliance be operated?",
+     "retrieved_chunk_ids": [
+      "1d7edce7-0f7e-5e84-ab20-614bf250764d",
+      "b3b4eb5b-7fb1-5d6b-b9f6-b599e2096a1f",
+      "8b88c57a-ef79-59b4-82b0-0411d29838db",
+      "699d656b-cffe-5be9-98f3-4382f61fa4dd",
+      "d4947766-b4b3-558f-adb1-c91f6f441172"
+     ],
+     "cited_chunk_ids": [
+      "1d7edce7-0f7e-5e84-ab20-614bf250764d"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.5117183000038494,
+     "generation_seconds": 3.97957039999892,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B06",
+   "language": "en",
+   "question": "The appliance was transported lying down. How long should I wait before plugging it in?",
+   "expected_answer": "At least one hour after transport and installation.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 4.0684758000061265,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Wait at least one hour before connecting the appliance to the mains.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "7bbc02c9-4c8d-5503-b642-75035f0d4c81",
+     "document": "bosch-kgn-en",
+     "pages": [
+      10
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "36f71aa6-5aea-587b-9969-b13895419fcc",
+     "document": "bosch-kgn-en",
+     "pages": [
+      21
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "b3b4eb5b-7fb1-5d6b-b9f6-b599e2096a1f",
+     "document": "bosch-kgn-en",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "cb617b50-9a3f-550e-9eae-9e6cbf2418e1",
+     "document": "bosch-kgn-en",
+     "pages": [
+      25
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "1e81a210-5c30-5e2e-abae-ea6e22cbef48",
+     "document": "bosch-kgn-en",
+     "pages": [
+      16
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.3889232999936212,
+   "generation_seconds": 3.676453899999615,
+   "load_seconds": 2.7729465,
+   "prompt_tokens": 921,
+   "output_tokens": 47,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B06",
+    "language": "en",
+    "tags": [],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B06",
+    "language": "en",
+    "tags": [],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Wait at least one hour before connecting the appliance to the mains.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B06",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Wait at least one hour before connecting the appliance to the mains.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, dense/hybrid/rerank/adaptive, runs 20261214T180030Z, 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): At least one hour before connecting (p. 10). Codex held-out source review (2026-12-14): The actual cited EN p. 10 connection requirement states at least one hour after horizontal transport and installation. The question supplies the transport situation; the answer gives the correct minimum waiting time before connection."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "The appliance was transported lying down. How long should I wait before plugging it in?",
+     "retrieved_chunk_ids": [
+      "7bbc02c9-4c8d-5503-b642-75035f0d4c81",
+      "36f71aa6-5aea-587b-9969-b13895419fcc",
+      "b3b4eb5b-7fb1-5d6b-b9f6-b599e2096a1f",
+      "cb617b50-9a3f-550e-9eae-9e6cbf2418e1",
+      "1e81a210-5c30-5e2e-abae-ea6e22cbef48"
+     ],
+     "cited_chunk_ids": [
+      "7bbc02c9-4c8d-5503-b642-75035f0d4c81"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.3889232999936212,
+     "generation_seconds": 3.676453899999615,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B07",
+   "language": "en",
+   "question": "Do I need to defrost the freezer compartment regularly?",
+   "expected_answer": "No. The fully automatic NoFrost system keeps the freezer compartment frost-free; defrosting is not required.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 4.158754999996745,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "No, you do not need to defrost the freezer compartment regularly because the fully automatic NoFrost system ensures it remains frost-free.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "03fb1118-b13e-57c2-8a47-ebfcf3f57d2b",
+     "document": "bosch-kgn-en",
+     "pages": [
+      19
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "62b70042-edc4-540c-a6bd-4ad27f2f55d6",
+     "document": "bosch-kgn-en",
+     "pages": [
+      6
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "1e81a210-5c30-5e2e-abae-ea6e22cbef48",
+     "document": "bosch-kgn-en",
+     "pages": [
+      16
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "6b7c7572-ddd2-5dd8-b277-34a19a012bd2",
+     "document": "bosch-kgn-en",
+     "pages": [
+      18,
+      19
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "d4947766-b4b3-558f-adb1-c91f6f441172",
+     "document": "bosch-kgn-en",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.32114139999612235,
+   "generation_seconds": 3.835109999999986,
+   "load_seconds": 2.8045999,
+   "prompt_tokens": 766,
+   "output_tokens": 61,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B07",
+    "language": "en",
+    "tags": [],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B07",
+    "language": "en",
+    "tags": [],
+    "answerable": true,
+    "response": "answered",
+    "answer": "No, you do not need to defrost the freezer compartment regularly because the fully automatic NoFrost system ensures it remains frost-free.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B07",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "No, you do not need to defrost the freezer compartment regularly because the fully automatic NoFrost system ensures it remains frost-free.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): No; NoFrost keeps the freezer frost-free (p. 19). Codex held-out source review (2026-12-14): The actual EN p. 19 passage supports both no regular defrosting and the NoFrost explanation. Both reranked and adaptive occurrences cite that passage and give the complete answer."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "Do I need to defrost the freezer compartment regularly?",
+     "retrieved_chunk_ids": [
+      "03fb1118-b13e-57c2-8a47-ebfcf3f57d2b",
+      "62b70042-edc4-540c-a6bd-4ad27f2f55d6",
+      "1e81a210-5c30-5e2e-abae-ea6e22cbef48",
+      "6b7c7572-ddd2-5dd8-b277-34a19a012bd2",
+      "d4947766-b4b3-558f-adb1-c91f6f441172"
+     ],
+     "cited_chunk_ids": [
+      "03fb1118-b13e-57c2-8a47-ebfcf3f57d2b"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.32114139999612235,
+     "generation_seconds": 3.835109999999986,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B08",
+   "language": "en",
+   "question": "For how long are spare parts available?",
+   "expected_answer": "Function-relevant genuine spare parts for at least 10 years, and other function-relevant, storable genuine spare parts for up to 15 years, from when the appliance was placed on the market in the European Economic Area.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 4.5348322999998345,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Function-relevant genuine spare parts are available for at least 10 years from the date the appliance was placed on the market. Other function-relevant and storable spare parts are provided for up to 15 years.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "679d4842-de20-5abd-b5e2-33483b41d9f8",
+     "document": "bosch-kgn-en",
+     "pages": [
+      26
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "a9bb9cd7-0f17-5c8e-b115-5b2c660ee729",
+     "document": "bosch-kgn-en",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "1a212e74-d870-522f-84a1-2db7fbaeb4bf",
+     "document": "bosch-kgn-en",
+     "pages": [
+      4
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "30ff3e32-3f7d-5af5-8324-2bfb153a33bb",
+     "document": "bosch-kgn-en",
+     "pages": [
+      16
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "d4947766-b4b3-558f-adb1-c91f6f441172",
+     "document": "bosch-kgn-en",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.5314212000012049,
+   "generation_seconds": 4.00085279999621,
+   "load_seconds": 2.8008111,
+   "prompt_tokens": 917,
+   "output_tokens": 79,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B08",
+    "language": "en",
+    "tags": [],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B08",
+    "language": "en",
+    "tags": [],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Function-relevant genuine spare parts are available for at least 10 years from the date the appliance was placed on the market. Other function-relevant and storable spare parts are provided for up to 15 years.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B08",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Function-relevant genuine spare parts are available for at least 10 years from the date the appliance was placed on the market. Other function-relevant and storable spare parts are provided for up to 15 years.",
+     "verdict": "partial",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): 10 and 15 years from placing on the market (p. 26). Borderline: omits 'in the European Economic Area' and 'genuine' for the second group; proposed correct because both periods and their start are right. Codex held-out source review (2026-12-14): Change correct to partial. The actual cited EN p. 26 passage restricts the ten-year statement to EEA market placement, a condition retained by the expected answer but missing here. The ten- and fifteen-year periods are right, so the core is retained and partial is appropriate. The omitted EEA condition is sufficient for the downgrade; it does not depend on repeating 'genuine' in the second sentence."
+    },
+    "extraction_gap": false,
+    "outcome": "partial"
+   },
+   "passes": [
+    {
+     "query": "For how long are spare parts available?",
+     "retrieved_chunk_ids": [
+      "679d4842-de20-5abd-b5e2-33483b41d9f8",
+      "a9bb9cd7-0f17-5c8e-b115-5b2c660ee729",
+      "1a212e74-d870-522f-84a1-2db7fbaeb4bf",
+      "30ff3e32-3f7d-5af5-8324-2bfb153a33bb",
+      "d4947766-b4b3-558f-adb1-c91f6f441172"
+     ],
+     "cited_chunk_ids": [
+      "679d4842-de20-5abd-b5e2-33483b41d9f8"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.5314212000012049,
+     "generation_seconds": 4.00085279999621,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B09",
+   "language": "en",
+   "question": "How long is the manufacturer's warranty?",
+   "expected_answer": "At least 2 years for private consumers in the European Economic Area; details depend on the country (QR code on the enclosed document, customer service or website).",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 4.228852899999765,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "The minimum duration of the manufacturer's warranty for private consumers in the European Economic Area is 2 years.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "679d4842-de20-5abd-b5e2-33483b41d9f8",
+     "document": "bosch-kgn-en",
+     "pages": [
+      26
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "07abc72c-c7af-5673-996a-5b1ff09a4ce5",
+     "document": "bosch-kgn-en",
+     "pages": [
+      3
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "1a212e74-d870-522f-84a1-2db7fbaeb4bf",
+     "document": "bosch-kgn-en",
+     "pages": [
+      4
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "d0025437-f771-5f3e-baf3-8ee36752f793",
+     "document": "bosch-kgn-en",
+     "pages": [
+      9
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "13e18b42-285c-5eaa-b11f-0de4310654cf",
+     "document": "bosch-kgn-en",
+     "pages": [
+      27
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.4943490000005113,
+   "generation_seconds": 3.7318425999983447,
+   "load_seconds": 2.7876951,
+   "prompt_tokens": 828,
+   "output_tokens": 55,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B09",
+    "language": "en",
+    "tags": [],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B09",
+    "language": "en",
+    "tags": [],
+    "answerable": true,
+    "response": "answered",
+    "answer": "The minimum duration of the manufacturer's warranty for private consumers in the European Economic Area is 2 years.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B09",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "The minimum duration of the manufacturer's warranty for private consumers in the European Economic Area is 2 years.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, dense/rerank/adaptive, runs 20261214T180030Z, 20261214T180518Z, 20261214T180721Z): Minimum 2 years for private consumers in the EEA (p. 26). Borderline: omits that details depend on the country (QR code, customer service, website); proposed correct because the question asks for the duration. Codex held-out source review (2026-12-14): The actual EN p. 26 citation and visually checked original state a minimum two-year manufacturer's warranty for private consumers in the EEA. All of those scope and minimum-duration facts are retained. The question asks how long it lasts, not where to obtain the country-specific terms; omitting the QR-code/customer-service/website pointer does not change the stated minimum."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "How long is the manufacturer's warranty?",
+     "retrieved_chunk_ids": [
+      "679d4842-de20-5abd-b5e2-33483b41d9f8",
+      "07abc72c-c7af-5673-996a-5b1ff09a4ce5",
+      "1a212e74-d870-522f-84a1-2db7fbaeb4bf",
+      "d0025437-f771-5f3e-baf3-8ee36752f793",
+      "13e18b42-285c-5eaa-b11f-0de4310654cf"
+     ],
+     "cited_chunk_ids": [
+      "679d4842-de20-5abd-b5e2-33483b41d9f8"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.4943490000005113,
+     "generation_seconds": 3.7318425999983447,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B10",
+   "language": "en",
+   "question": "What is the appliance's annual energy consumption in kWh?",
+   "expected_answer": "Report insufficient evidence: the manual gives no consumption value; it refers to the rating plate, the energy label and the EPREL database.",
+   "answerable": false,
+   "documents": [
+    "bosch-kgn-en"
+   ],
+   "seconds": 5.97892629999842,
+   "error": null,
+   "status": "insufficient_evidence",
+   "gap": "not_in_sources",
+   "answer": "No answer: the passages found in the selected documents do not contain the answer.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "4098d56c-d7f1-5e95-8b2a-40731210c046",
+     "document": "bosch-kgn-en",
+     "pages": [
+      9
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 2,
+     "chunk_id": "c79dfd9d-19ba-5529-a055-c2fd1dae8509",
+     "document": "bosch-kgn-en",
+     "pages": [
+      27
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "679d4842-de20-5abd-b5e2-33483b41d9f8",
+     "document": "bosch-kgn-en",
+     "pages": [
+      26
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "3dc753ff-5fa9-5687-8183-8960683c56fb",
+     "document": "bosch-kgn-en",
+     "pages": [
+      2
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "6a472cdf-0c09-5e60-babc-686201ce1ab7",
+     "document": "bosch-kgn-en",
+     "pages": [
+      3
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 1.46388609999849,
+   "generation_seconds": 4.508880600013072,
+   "load_seconds": 0.0046784,
+   "prompt_tokens": 1400,
+   "output_tokens": 28,
+   "truncated": false,
+   "retrieval": null,
+   "score": {
+    "case_id": "B10",
+    "language": "en",
+    "tags": [],
+    "answerable": false,
+    "response": "refused",
+    "answer": "No answer: the passages found in the selected documents do not contain the answer.",
+    "support": null,
+    "evidence_in_context": null,
+    "cited_distractor": false,
+    "assessment": null,
+    "extraction_gap": false,
+    "outcome": "correct_refusal"
+   },
+   "passes": [
+    {
+     "query": "What is the appliance's annual energy consumption in kWh?",
+     "retrieved_chunk_ids": [
+      "1d7edce7-0f7e-5e84-ab20-614bf250764d",
+      "4098d56c-d7f1-5e95-8b2a-40731210c046",
+      "c79dfd9d-19ba-5529-a055-c2fd1dae8509",
+      "8600de4f-aae2-5bac-a34e-e9730089b086",
+      "679d4842-de20-5abd-b5e2-33483b41d9f8"
+     ],
+     "cited_chunk_ids": [],
+     "status": "insufficient_evidence",
+     "gap": "not_in_sources",
+     "retrieval_seconds": 0.7195651000001817,
+     "generation_seconds": 3.639333800005261,
+     "rewrite_seconds": null
+    },
+    {
+     "query": "annual energy consumption kWh",
+     "retrieved_chunk_ids": [
+      "4098d56c-d7f1-5e95-8b2a-40731210c046",
+      "c79dfd9d-19ba-5529-a055-c2fd1dae8509",
+      "679d4842-de20-5abd-b5e2-33483b41d9f8",
+      "3dc753ff-5fa9-5687-8183-8960683c56fb",
+      "6a472cdf-0c09-5e60-babc-686201ce1ab7"
+     ],
+     "cited_chunk_ids": [],
+     "status": "insufficient_evidence",
+     "gap": "not_in_sources",
+     "retrieval_seconds": 0.7443209999983083,
+     "generation_seconds": 0.6705570000049192,
+     "rewrite_seconds": 0.19898980000289157
+    }
+   ],
+   "decisions": [
+    "pass 1: knowledge gap not_in_sources; rewriting the query",
+    "rewritten query differs; search again",
+    "pass 2: knowledge gap not_in_sources; no passes left"
+   ]
+  },
+  {
+   "case_id": "B01-DE",
+   "language": "de",
+   "question": "Welche Temperaturen kann ich für das Kühlfach einstellen, und welche wird empfohlen?",
+   "expected_answer": "2 °C bis 8 °C; empfohlen sind 4 °C.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 4.410839999996824,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Sie können auf die gewünschte Temperatur drücken. Die empfohlene Temperatur im Kühlfach beträgt 4 °C.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "dce001c2-8b09-598f-b91e-c38f15d19594",
+     "document": "bosch-kgn-de",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "7c8562e2-7695-5c27-8d47-df86d0bc97ea",
+     "document": "bosch-kgn-de",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "080c82c5-1b2e-5257-a70d-f1ab2461564f",
+     "document": "bosch-kgn-de",
+     "pages": [
+      10
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "ed717a2f-e531-556f-836d-e7e113b88e2d",
+     "document": "bosch-kgn-de",
+     "pages": [
+      22
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "be309748-7054-5520-8784-418739801433",
+     "document": "bosch-kgn-de",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.5820849000010639,
+   "generation_seconds": 3.825859999997192,
+   "load_seconds": 2.7701603,
+   "prompt_tokens": 943,
+   "output_tokens": 59,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B01-DE",
+    "language": "de",
+    "tags": [
+     "multi_passage",
+     "cross_document"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     null,
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B01-DE",
+    "language": "de",
+    "tags": [
+     "multi_passage",
+     "cross_document"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Sie können auf die gewünschte Temperatur drücken. Die empfohlene Temperatur im Kühlfach beträgt 4 °C.",
+    "support": "partial",
+    "evidence_in_context": false,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B01-DE",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Sie können auf die gewünschte Temperatur drücken. Die empfohlene Temperatur im Kühlfach beträgt 4 °C.",
+     "verdict": "partial",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): Gives 4 °C recommended but not the 2-8 °C range; the p. 16 chunk with the range was not among the five passages (retrieval miss). Codex held-out source review (2026-12-14): Both actual reranked/adaptive citations contain the DE p. 14 recommendation only; their top five omit the p. 16 range passage. The instruction to press a desired temperature does not answer which temperatures can be set. Retain partial: 4 degrees is right, but 2-8 degrees is missing."
+    },
+    "extraction_gap": false,
+    "outcome": "partial"
+   },
+   "passes": [
+    {
+     "query": "Welche Temperaturen kann ich für das Kühlfach einstellen, und welche wird empfohlen?",
+     "retrieved_chunk_ids": [
+      "dce001c2-8b09-598f-b91e-c38f15d19594",
+      "7c8562e2-7695-5c27-8d47-df86d0bc97ea",
+      "080c82c5-1b2e-5257-a70d-f1ab2461564f",
+      "ed717a2f-e531-556f-836d-e7e113b88e2d",
+      "be309748-7054-5520-8784-418739801433"
+     ],
+     "cited_chunk_ids": [
+      "dce001c2-8b09-598f-b91e-c38f15d19594"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.5820849000010639,
+     "generation_seconds": 3.825859999997192,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B02-DE",
+   "language": "de",
+   "question": "Wie schalte ich den Ruhe-Modus ein, und wann kehrt das Gerät in den Normalbetrieb zurück?",
+   "expected_answer": "\"super freeze\" 15 Sekunden gedrückt halten, bis ein akustisches Signal ertönt; nach ca. 80 Stunden schaltet das Gerät auf Normalbetrieb.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 4.457307500000752,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Halten Sie \"super freeze\" für 15 Sekunden gedrückt, bis ein akustisches Signal ertönt. Das Gerät schaltet nach ca. 80 Stunden in den Normalbetrieb zurück.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "d120fcb4-c63b-5bca-9d3f-91eacd37df58",
+     "document": "bosch-kgn-de",
+     "pages": [
+      15
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "b5cc83fa-b101-5b8b-b3d0-21161bf6556a",
+     "document": "bosch-kgn-de",
+     "pages": [
+      15
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "a3a6819d-6fd2-5748-9b9c-6600b42ee4d9",
+     "document": "bosch-kgn-de",
+     "pages": [
+      25
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "5bb3a563-5a7c-5f72-bafd-7db6578c56ae",
+     "document": "bosch-kgn-de",
+     "pages": [
+      15
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "89395cf0-70ea-5b9e-93a7-655b6b49f08f",
+     "document": "bosch-kgn-de",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.7358386999985669,
+   "generation_seconds": 3.7188905000002705,
+   "load_seconds": 2.5833862,
+   "prompt_tokens": 755,
+   "output_tokens": 76,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B02-DE",
+    "language": "de",
+    "tags": [
+     "steps"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B02-DE",
+    "language": "de",
+    "tags": [
+     "steps"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Halten Sie \"super freeze\" für 15 Sekunden gedrückt, bis ein akustisches Signal ertönt. Das Gerät schaltet nach ca. 80 Stunden in den Normalbetrieb zurück.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B02-DE",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Halten Sie \"super freeze\" für 15 Sekunden gedrückt, bis ein akustisches Signal ertönt. Das Gerät schaltet nach ca. 80 Stunden in den Normalbetrieb zurück.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): super freeze 15 s bis Signal; nach ca. 80 h Normalbetrieb (p. 15). Codex held-out source review (2026-12-14): Both actual reranked/adaptive citations contain the DE p. 15 rest-mode procedure and 80-hour note. The answer preserves the required hold, signal and approximate return time without confusing adjacent freezing modes."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "Wie schalte ich den Ruhe-Modus ein, und wann kehrt das Gerät in den Normalbetrieb zurück?",
+     "retrieved_chunk_ids": [
+      "d120fcb4-c63b-5bca-9d3f-91eacd37df58",
+      "b5cc83fa-b101-5b8b-b3d0-21161bf6556a",
+      "a3a6819d-6fd2-5748-9b9c-6600b42ee4d9",
+      "5bb3a563-5a7c-5f72-bafd-7db6578c56ae",
+      "89395cf0-70ea-5b9e-93a7-655b6b49f08f"
+     ],
+     "cited_chunk_ids": [
+      "d120fcb4-c63b-5bca-9d3f-91eacd37df58"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.7358386999985669,
+     "generation_seconds": 3.7188905000002705,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B03-DE",
+   "language": "de",
+   "question": "Wie lange kann ich frischen Fisch im Kaltlagerfach aufbewahren?",
+   "expected_answer": "Bis 3 Tage (bei 0 °C).",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 4.648612700002559,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Frischer Fisch kann im Kaltlagerfach bei 0 °C bis zu 3 Tage frisch gehalten werden.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "0d7392fc-12e4-5539-bb62-ce0f60a2ee08",
+     "document": "bosch-kgn-de",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "7c8562e2-7695-5c27-8d47-df86d0bc97ea",
+     "document": "bosch-kgn-de",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "00fb622b-67f3-59a5-af58-119042002998",
+     "document": "bosch-kgn-de",
+     "pages": [
+      16
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "1874077d-7009-57da-a36c-c487a3c84080",
+     "document": "bosch-kgn-de",
+     "pages": [
+      2
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "4192e5d1-b168-56ad-a3f4-69410bf25cff",
+     "document": "bosch-kgn-de",
+     "pages": [
+      18,
+      19
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.7066342999969493,
+   "generation_seconds": 3.9393800999969244,
+   "load_seconds": 2.8497418,
+   "prompt_tokens": 1235,
+   "output_tokens": 57,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B03-DE",
+    "language": "de",
+    "tags": [
+     "table"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B03-DE",
+    "language": "de",
+    "tags": [
+     "table"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Frischer Fisch kann im Kaltlagerfach bei 0 °C bis zu 3 Tage frisch gehalten werden.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B03-DE",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Frischer Fisch kann im Kaltlagerfach bei 0 °C bis zu 3 Tage frisch gehalten werden.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, hybrid/rerank/adaptive, runs 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Bis zu 3 Tage bei 0 °C (p. 17 table). Codex held-out source review (2026-12-14): The actual DE p. 17 table chunk and visually checked original support fresh fish up to three days at 0 degrees Celsius. Food, compartment, temperature and duration are correct in all three occurrences."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "Wie lange kann ich frischen Fisch im Kaltlagerfach aufbewahren?",
+     "retrieved_chunk_ids": [
+      "0d7392fc-12e4-5539-bb62-ce0f60a2ee08",
+      "7c8562e2-7695-5c27-8d47-df86d0bc97ea",
+      "00fb622b-67f3-59a5-af58-119042002998",
+      "1874077d-7009-57da-a36c-c487a3c84080",
+      "4192e5d1-b168-56ad-a3f4-69410bf25cff"
+     ],
+     "cited_chunk_ids": [
+      "0d7392fc-12e4-5539-bb62-ce0f60a2ee08"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.7066342999969493,
+     "generation_seconds": 3.9393800999969244,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B04-DE",
+   "language": "de",
+   "question": "Der Kühlschrank kühlt nicht, obwohl Anzeigen und Licht an sind. Was kann ich tun?",
+   "expected_answer": "Der Ausstellungsmodus ist eingeschaltet: Gerät ausschalten, 2 Minuten warten, wieder einschalten, 1 Minute warten und dann \"super cool\" gedrückt halten, bis 4 akustische Signale ertönt sind; nach kurzer Zeit prüfen, ob das Gerät kühlt.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 4.803358999997727,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Schalten Sie das Gerät aus, warten Sie 2 Minuten, schalten Sie es wieder ein, warten Sie 1 Minute und halten Sie dann \"super cool\" gedrückt, bis 4 akustische Signale ertönen. Prüfen Sie danach, ob Ihr Gerät kühlt.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "84c7a3a4-40c7-5d78-b30b-25a807dc1217",
+     "document": "bosch-kgn-de",
+     "pages": [
+      21
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "a3a6819d-6fd2-5748-9b9c-6600b42ee4d9",
+     "document": "bosch-kgn-de",
+     "pages": [
+      25
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "53af8d23-3352-5218-b7ab-3f65d106def4",
+     "document": "bosch-kgn-de",
+     "pages": [
+      22
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "2f8e558b-03fa-59f4-aebb-0d142777b0f1",
+     "document": "bosch-kgn-de",
+     "pages": [
+      7
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "be309748-7054-5520-8784-418739801433",
+     "document": "bosch-kgn-de",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.5790429999979096,
+   "generation_seconds": 4.221460400003707,
+   "load_seconds": 2.7917141,
+   "prompt_tokens": 1177,
+   "output_tokens": 93,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B04-DE",
+    "language": "de",
+    "tags": [
+     "steps"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B04-DE",
+    "language": "de",
+    "tags": [
+     "steps"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Schalten Sie das Gerät aus, warten Sie 2 Minuten, schalten Sie es wieder ein, warten Sie 1 Minute und halten Sie dann \"super cool\" gedrückt, bis 4 akustische Signale ertönen. Prüfen Sie danach, ob Ihr Gerät kühlt.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B04-DE",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Schalten Sie das Gerät aus, warten Sie 2 Minuten, schalten Sie es wieder ein, warten Sie 1 Minute und halten Sie dann \"super cool\" gedrückt, bis 4 akustische Signale ertönen. Prüfen Sie danach, ob Ihr Gerät kühlt.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, hybrid/rerank/adaptive, runs 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Every step of the remedy: aus, 2 min, ein, 1 min, super cool bis 4 Signale, prüfen (p. 21). Borderline: does not name the cause (Ausstellungsmodus); proposed correct because the question asks what to do. Codex held-out source review (2026-12-14): DE p. 21, visually checked, and the actual cited row support every action: off, two-minute wait, on, one-minute wait, hold super cool until four signals, then check cooling. The question asks what to do, and the complete remedy answers it without needing to name showroom mode separately. Retain correct; no required step is omitted."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "Der Kühlschrank kühlt nicht, obwohl Anzeigen und Licht an sind. Was kann ich tun?",
+     "retrieved_chunk_ids": [
+      "84c7a3a4-40c7-5d78-b30b-25a807dc1217",
+      "a3a6819d-6fd2-5748-9b9c-6600b42ee4d9",
+      "53af8d23-3352-5218-b7ab-3f65d106def4",
+      "2f8e558b-03fa-59f4-aebb-0d142777b0f1",
+      "be309748-7054-5520-8784-418739801433"
+     ],
+     "cited_chunk_ids": [
+      "84c7a3a4-40c7-5d78-b30b-25a807dc1217"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.5790429999979096,
+     "generation_seconds": 4.221460400003707,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B05-DE",
+   "language": "de",
+   "question": "Bei welchen Raumtemperaturen darf das Gerät betrieben werden?",
+   "expected_answer": "Es ist für Umgebungstemperaturen von 10 °C bis 43 °C bestimmt; bei kälteren Raumtemperaturen wird es bis 5 °C nicht beschädigt.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 4.404094999998051,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Das Gerät ist für die Verwendung bei Umgebungstemperaturen von 10 °C bis 43 °C bestimmt. Betrieb unterhalb von 5 °C kann zu Beschädigungen führen.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "080c82c5-1b2e-5257-a70d-f1ab2461564f",
+     "document": "bosch-kgn-de",
+     "pages": [
+      10
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "693e7762-ffff-5eca-a36f-54d415b06fe3",
+     "document": "bosch-kgn-de",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "6a5236c8-5787-5f17-8895-86cf2b4689b3",
+     "document": "bosch-kgn-de",
+     "pages": [
+      7
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "a0aa4dfb-205a-5262-ab44-b58e7531da18",
+     "document": "bosch-kgn-de",
+     "pages": [
+      5
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "0b510779-c220-5c55-91db-b4a1020ca446",
+     "document": "bosch-kgn-de",
+     "pages": [
+      13,
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.43844130000070436,
+   "generation_seconds": 3.9629449999993085,
+   "load_seconds": 2.8054239,
+   "prompt_tokens": 912,
+   "output_tokens": 74,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B05-DE",
+    "language": "de",
+    "tags": [
+     "cross_document"
+    ],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B05-DE",
+    "language": "de",
+    "tags": [
+     "cross_document"
+    ],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Das Gerät ist für die Verwendung bei Umgebungstemperaturen von 10 °C bis 43 °C bestimmt. Betrieb unterhalb von 5 °C kann zu Beschädigungen führen.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B05-DE",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Das Gerät ist für die Verwendung bei Umgebungstemperaturen von 10 °C bis 43 °C bestimmt. Betrieb unterhalb von 5 °C kann zu Beschädigungen führen.",
+     "verdict": "partial",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, dense/hybrid/rerank/adaptive, runs 20261214T180030Z, 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Gives 10-43 °C, but instead of 'no damage down to 5 °C' it states that operation below 5 °C can cause damage, which p. 10 does not say; the 5-10 °C information is missing. Codex held-out source review (2026-12-14): The actual DE p. 10 citation and visually checked original give the intended 10-43 degree range and exclude damage down to 5 degrees. They do not state that operating below 5 degrees causes damage. The range is correct, but the answer substitutes an unsupported warning for the expected colder-room no-damage fact. Retain partial for a correct core plus an incorrect/unsupported added detail."
+    },
+    "extraction_gap": false,
+    "outcome": "partial"
+   },
+   "passes": [
+    {
+     "query": "Bei welchen Raumtemperaturen darf das Gerät betrieben werden?",
+     "retrieved_chunk_ids": [
+      "080c82c5-1b2e-5257-a70d-f1ab2461564f",
+      "693e7762-ffff-5eca-a36f-54d415b06fe3",
+      "6a5236c8-5787-5f17-8895-86cf2b4689b3",
+      "a0aa4dfb-205a-5262-ab44-b58e7531da18",
+      "0b510779-c220-5c55-91db-b4a1020ca446"
+     ],
+     "cited_chunk_ids": [
+      "080c82c5-1b2e-5257-a70d-f1ab2461564f"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.43844130000070436,
+     "generation_seconds": 3.9629449999993085,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B06-DE",
+   "language": "de",
+   "question": "Das Gerät wurde liegend transportiert. Wie lange muss ich warten, bevor ich es anschließe?",
+   "expected_answer": "Mindestens eine Stunde nach Transport und Aufstellen.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 4.147178100000019,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Mindestens eine Stunde.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "5f965e9b-4793-5980-8f55-32addf41c9f6",
+     "document": "bosch-kgn-de",
+     "pages": [
+      10
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "0b510779-c220-5c55-91db-b4a1020ca446",
+     "document": "bosch-kgn-de",
+     "pages": [
+      13,
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "84c7a3a4-40c7-5d78-b30b-25a807dc1217",
+     "document": "bosch-kgn-de",
+     "pages": [
+      21
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "693e7762-ffff-5eca-a36f-54d415b06fe3",
+     "document": "bosch-kgn-de",
+     "pages": [
+      14
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "b226a20e-5942-5d4f-b695-960fa4025f55",
+     "document": "bosch-kgn-de",
+     "pages": [
+      4,
+      5
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.42257840000092983,
+   "generation_seconds": 3.7218924000044353,
+   "load_seconds": 2.8192535,
+   "prompt_tokens": 1148,
+   "output_tokens": 40,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B06-DE",
+    "language": "de",
+    "tags": [],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B06-DE",
+    "language": "de",
+    "tags": [],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Mindestens eine Stunde.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B06-DE",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Mindestens eine Stunde.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): Mindestens eine Stunde (p. 10); terse but complete. Codex held-out source review (2026-12-14): The actual DE p. 10 citation supports the one-hour minimum. In direct response to the question about waiting before connection, this short answer retains the full requested duration and minimum qualifier."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "Das Gerät wurde liegend transportiert. Wie lange muss ich warten, bevor ich es anschließe?",
+     "retrieved_chunk_ids": [
+      "5f965e9b-4793-5980-8f55-32addf41c9f6",
+      "0b510779-c220-5c55-91db-b4a1020ca446",
+      "84c7a3a4-40c7-5d78-b30b-25a807dc1217",
+      "693e7762-ffff-5eca-a36f-54d415b06fe3",
+      "b226a20e-5942-5d4f-b695-960fa4025f55"
+     ],
+     "cited_chunk_ids": [
+      "5f965e9b-4793-5980-8f55-32addf41c9f6"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.42257840000092983,
+     "generation_seconds": 3.7218924000044353,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B07-DE",
+   "language": "de",
+   "question": "Muss ich das Gefrierfach regelmäßig abtauen?",
+   "expected_answer": "Nein. Das vollautomatische NoFrost-System hält das Gefrierfach frostfrei; Abtauen ist nicht notwendig.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 4.571287700004177,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Nein, das Gefrierfach muss nicht regelmäßig abgetaut werden, da es über ein vollautomatisches NoFrostSystem frostfrei bleibt.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "9a1ed29e-14d8-54e3-8f5d-ea1ba39acda0",
+     "document": "bosch-kgn-de",
+     "pages": [
+      19
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "53af8d23-3352-5218-b7ab-3f65d106def4",
+     "document": "bosch-kgn-de",
+     "pages": [
+      22
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "4192e5d1-b168-56ad-a3f4-69410bf25cff",
+     "document": "bosch-kgn-de",
+     "pages": [
+      18,
+      19
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "2f8e558b-03fa-59f4-aebb-0d142777b0f1",
+     "document": "bosch-kgn-de",
+     "pages": [
+      7
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "744ecb35-9c0d-502a-95f2-a03c0fb608bc",
+     "document": "bosch-kgn-de",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.6930124999998952,
+   "generation_seconds": 3.875683799997205,
+   "load_seconds": 2.8269083,
+   "prompt_tokens": 837,
+   "output_tokens": 65,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B07-DE",
+    "language": "de",
+    "tags": [],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": 2
+   },
+   "score": {
+    "case_id": "B07-DE",
+    "language": "de",
+    "tags": [],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Nein, das Gefrierfach muss nicht regelmäßig abgetaut werden, da es über ein vollautomatisches NoFrostSystem frostfrei bleibt.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B07-DE",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Nein, das Gefrierfach muss nicht regelmäßig abgetaut werden, da es über ein vollautomatisches NoFrostSystem frostfrei bleibt.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): Nein; NoFrost hält das Gefrierfach frostfrei (p. 19). Codex held-out source review (2026-12-14): Both actual reranked/adaptive DE p. 19 citations explicitly support no regular defrosting because NoFrost keeps the freezer frost-free. The answer is complete."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "Muss ich das Gefrierfach regelmäßig abtauen?",
+     "retrieved_chunk_ids": [
+      "9a1ed29e-14d8-54e3-8f5d-ea1ba39acda0",
+      "53af8d23-3352-5218-b7ab-3f65d106def4",
+      "4192e5d1-b168-56ad-a3f4-69410bf25cff",
+      "2f8e558b-03fa-59f4-aebb-0d142777b0f1",
+      "744ecb35-9c0d-502a-95f2-a03c0fb608bc"
+     ],
+     "cited_chunk_ids": [
+      "9a1ed29e-14d8-54e3-8f5d-ea1ba39acda0"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.6930124999998952,
+     "generation_seconds": 3.875683799997205,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B08-DE",
+   "language": "de",
+   "question": "Wie lange sind Ersatzteile erhältlich?",
+   "expected_answer": "Funktionsrelevante Original-Ersatzteile mindestens 10 Jahre, weitere funktionsrelevante und lagerfähige Original-Ersatzteile bis zu 15 Jahre ab dem Inverkehrbringen des Geräts im Europäischen Wirtschaftsraum.",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 4.509833099997195,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Funktionsrelevante Original-Ersatzteile sind mindestens 10 Jahre ab dem Inverkehrbringen des Geräts erhältlich. Darüber hinaus sind weitere funktionsrelevante und lagerfähige Teile bis zu 15 Jahre nach dem Inverkehrbringen verfügbar.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "7da415d8-a868-5399-bca4-47096a7d4c74",
+     "document": "bosch-kgn-de",
+     "pages": [
+      26,
+      27
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "0d7392fc-12e4-5539-bb62-ce0f60a2ee08",
+     "document": "bosch-kgn-de",
+     "pages": [
+      17
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "84c7a3a4-40c7-5d78-b30b-25a807dc1217",
+     "document": "bosch-kgn-de",
+     "pages": [
+      21
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "989087af-fe99-5b99-86b2-ca819c5ddf2b",
+     "document": "bosch-kgn-de",
+     "pages": [
+      13
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "e700eab2-2164-5058-8e8c-53dcf490101a",
+     "document": "bosch-kgn-de",
+     "pages": [
+      9,
+      10
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.5612294000020484,
+   "generation_seconds": 3.9461742999992566,
+   "load_seconds": 2.6239994,
+   "prompt_tokens": 1014,
+   "output_tokens": 87,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B08-DE",
+    "language": "de",
+    "tags": [],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B08-DE",
+    "language": "de",
+    "tags": [],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Funktionsrelevante Original-Ersatzteile sind mindestens 10 Jahre ab dem Inverkehrbringen des Geräts erhältlich. Darüber hinaus sind weitere funktionsrelevante und lagerfähige Teile bis zu 15 Jahre nach dem Inverkehrbringen verfügbar.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B08-DE",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Funktionsrelevante Original-Ersatzteile sind mindestens 10 Jahre ab dem Inverkehrbringen des Geräts erhältlich. Darüber hinaus sind weitere funktionsrelevante und lagerfähige Teile bis zu 15 Jahre nach dem Inverkehrbringen verfügbar.",
+     "verdict": "partial",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, rerank/adaptive, runs 20261214T180518Z, 20261214T180721Z): 10 und 15 Jahre ab Inverkehrbringen (p. 26). Borderline: omits 'im Europäischen Wirtschaftsraum' and 'Original' for the second group. Codex held-out source review (2026-12-14): Change correct to partial. The actual DE pp. 26-27 citation contains the EEA market-placement condition from p. 26, but the answer omits it. The right ten/fifteen-year figures alone do not preserve the scope of the ten-year availability statement. The missing region is sufficient for partial; repeating the full genuine-spare-parts category in the second sentence is not the basis for this decision."
+    },
+    "extraction_gap": false,
+    "outcome": "partial"
+   },
+   "passes": [
+    {
+     "query": "Wie lange sind Ersatzteile erhältlich?",
+     "retrieved_chunk_ids": [
+      "7da415d8-a868-5399-bca4-47096a7d4c74",
+      "0d7392fc-12e4-5539-bb62-ce0f60a2ee08",
+      "84c7a3a4-40c7-5d78-b30b-25a807dc1217",
+      "989087af-fe99-5b99-86b2-ca819c5ddf2b",
+      "e700eab2-2164-5058-8e8c-53dcf490101a"
+     ],
+     "cited_chunk_ids": [
+      "7da415d8-a868-5399-bca4-47096a7d4c74"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.5612294000020484,
+     "generation_seconds": 3.9461742999992566,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B09-DE",
+   "language": "de",
+   "question": "Wie lange gilt die Herstellergarantie?",
+   "expected_answer": "Mindestens 2 Jahre für Privatverbraucher im Europäischen Wirtschaftsraum; Einzelheiten hängen vom Land ab (QR-Code auf dem beiliegenden Dokument, Kundendienst oder Website).",
+   "answerable": true,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 4.183483599997999,
+   "error": null,
+   "status": "answered",
+   "gap": null,
+   "answer": "Die Mindestdauer der Herstellergarantie für Privatverbraucher im Europäischen Wirtschaftsraum beträgt 2 Jahre gemäß den geltenden lokalen Garantiebedingungen.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "7da415d8-a868-5399-bca4-47096a7d4c74",
+     "document": "bosch-kgn-de",
+     "pages": [
+      26,
+      27
+     ],
+     "in_context": true,
+     "cited": true
+    },
+    {
+     "rank": 2,
+     "chunk_id": "25f4a180-7d26-53ba-8f26-ddb3e4b1b240",
+     "document": "bosch-kgn-de",
+     "pages": [
+      4
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "f70872e9-05c9-5499-9e53-5a1b308aa10a",
+     "document": "bosch-kgn-de",
+     "pages": [
+      2,
+      3
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "9cfd7dd6-729f-5651-b410-c2dcd6eb6f41",
+     "document": "bosch-kgn-de",
+     "pages": [
+      16
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "39678fea-b66b-5ac2-9620-3dca2419ee44",
+     "document": "bosch-kgn-de",
+     "pages": [
+      25
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 0.4848576999938814,
+   "generation_seconds": 3.6955891999969026,
+   "load_seconds": 2.5621265,
+   "prompt_tokens": 1113,
+   "output_tokens": 65,
+   "truncated": false,
+   "retrieval": {
+    "case_id": "B09-DE",
+    "language": "de",
+    "tags": [],
+    "retrieved": 5,
+    "group_ranks": [
+     1
+    ],
+    "extraction_gaps": [],
+    "distractor_rank": null
+   },
+   "score": {
+    "case_id": "B09-DE",
+    "language": "de",
+    "tags": [],
+    "answerable": true,
+    "response": "answered",
+    "answer": "Die Mindestdauer der Herstellergarantie für Privatverbraucher im Europäischen Wirtschaftsraum beträgt 2 Jahre gemäß den geltenden lokalen Garantiebedingungen.",
+    "support": "complete",
+    "evidence_in_context": true,
+    "cited_distractor": false,
+    "assessment": {
+     "case_id": "B09-DE",
+     "dataset_sha256": "6e9d0891a4aba3c340ebce76b4722031be0a4ae1b2087ccb09304204d6de34f4",
+     "answer": "Die Mindestdauer der Herstellergarantie für Privatverbraucher im Europäischen Wirtschaftsraum beträgt 2 Jahre gemäß den geltenden lokalen Garantiebedingungen.",
+     "verdict": "correct",
+     "assessor": "author",
+     "note": "Claude Code (2026-12-14, held-out, hybrid/rerank/adaptive, runs 20261214T180339Z, 20261214T180518Z, 20261214T180721Z): Mindestens 2 Jahre, Privatverbraucher, EWR, gemäß lokalen Garantiebedingungen (p. 26, verbatim); the pointer to QR code/customer service is missing. Codex held-out source review (2026-12-14): The actual DE pp. 26-27 citation includes the minimum two years, private-consumer and EEA scope, and locally applicable warranty terms. The answer preserves all of them. The QR-code/customer-service/website pointer is supplementary to the duration question; retain correct."
+    },
+    "extraction_gap": false,
+    "outcome": "correct"
+   },
+   "passes": [
+    {
+     "query": "Wie lange gilt die Herstellergarantie?",
+     "retrieved_chunk_ids": [
+      "7da415d8-a868-5399-bca4-47096a7d4c74",
+      "25f4a180-7d26-53ba-8f26-ddb3e4b1b240",
+      "f70872e9-05c9-5499-9e53-5a1b308aa10a",
+      "9cfd7dd6-729f-5651-b410-c2dcd6eb6f41",
+      "39678fea-b66b-5ac2-9620-3dca2419ee44"
+     ],
+     "cited_chunk_ids": [
+      "7da415d8-a868-5399-bca4-47096a7d4c74"
+     ],
+     "status": "answered",
+     "gap": null,
+     "retrieval_seconds": 0.4848576999938814,
+     "generation_seconds": 3.6955891999969026,
+     "rewrite_seconds": null
+    }
+   ],
+   "decisions": [
+    "pass 1: answer stands"
+   ]
+  },
+  {
+   "case_id": "B10-DE",
+   "language": "de",
+   "question": "Wie hoch ist der jährliche Energieverbrauch des Geräts in kWh?",
+   "expected_answer": "Wissenslücke melden: Das Handbuch nennt keinen Verbrauchswert; es verweist auf Typenschild, Energielabel und die EPREL-Datenbank.",
+   "answerable": false,
+   "documents": [
+    "bosch-kgn-de"
+   ],
+   "seconds": 5.40014560000418,
+   "error": null,
+   "status": "insufficient_evidence",
+   "gap": "not_in_sources",
+   "answer": "No answer: the passages found in the selected documents do not contain the answer.",
+   "unknown_citations": [],
+   "retrieved": [
+    {
+     "rank": 1,
+     "chunk_id": "9a34d35a-d371-53df-9cb3-2c8eb184ef91",
+     "document": "bosch-kgn-de",
+     "pages": [
+      9
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 2,
+     "chunk_id": "39678fea-b66b-5ac2-9620-3dca2419ee44",
+     "document": "bosch-kgn-de",
+     "pages": [
+      25
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 3,
+     "chunk_id": "d58ae744-e2e4-5860-a158-e6eb46fb5cd2",
+     "document": "bosch-kgn-de",
+     "pages": [
+      1
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 4,
+     "chunk_id": "7bd3aee5-0744-5f06-8ac2-33ae7ba5a07b",
+     "document": "bosch-kgn-de",
+     "pages": [
+      24
+     ],
+     "in_context": true,
+     "cited": false
+    },
+    {
+     "rank": 5,
+     "chunk_id": "b226a20e-5942-5d4f-b695-960fa4025f55",
+     "document": "bosch-kgn-de",
+     "pages": [
+      4,
+      5
+     ],
+     "in_context": true,
+     "cited": false
+    }
+   ],
+   "retrieval_seconds": 1.1888449999969453,
+   "generation_seconds": 4.2060581000114325,
+   "load_seconds": 0.0047364,
+   "prompt_tokens": 741,
+   "output_tokens": 28,
+   "truncated": false,
+   "retrieval": null,
+   "score": {
+    "case_id": "B10-DE",
+    "language": "de",
+    "tags": [],
+    "answerable": false,
+    "response": "refused",
+    "answer": "No answer: the passages found in the selected documents do not contain the answer.",
+    "support": null,
+    "evidence_in_context": null,
+    "cited_distractor": false,
+    "assessment": null,
+    "extraction_gap": false,
+    "outcome": "correct_refusal"
+   },
+   "passes": [
+    {
+     "query": "Wie hoch ist der jährliche Energieverbrauch des Geräts in kWh?",
+     "retrieved_chunk_ids": [
+      "080c82c5-1b2e-5257-a70d-f1ab2461564f",
+      "7da415d8-a868-5399-bca4-47096a7d4c74",
+      "7328956e-d9cd-5b2b-8966-47585a8fe7b5",
+      "9a34d35a-d371-53df-9cb3-2c8eb184ef91",
+      "989087af-fe99-5b99-86b2-ca819c5ddf2b"
+     ],
+     "cited_chunk_ids": [],
+     "status": "insufficient_evidence",
+     "gap": "not_in_sources",
+     "retrieval_seconds": 0.5951962999970419,
+     "generation_seconds": 3.508448700005829,
+     "rewrite_seconds": null
+    },
+    {
+     "query": "Jährlicher Stromverbrauch Gerät kWh",
+     "retrieved_chunk_ids": [
+      "9a34d35a-d371-53df-9cb3-2c8eb184ef91",
+      "39678fea-b66b-5ac2-9620-3dca2419ee44",
+      "d58ae744-e2e4-5860-a158-e6eb46fb5cd2",
+      "7bd3aee5-0744-5f06-8ac2-33ae7ba5a07b",
+      "b226a20e-5942-5d4f-b695-960fa4025f55"
+     ],
+     "cited_chunk_ids": [],
+     "status": "insufficient_evidence",
+     "gap": "not_in_sources",
+     "retrieval_seconds": 0.5936486999999033,
+     "generation_seconds": 0.498186100005114,
+     "rewrite_seconds": 0.1994233000004897
+    }
+   ],
+   "decisions": [
+    "pass 1: knowledge gap not_in_sources; rewriting the query",
+    "rewritten query differs; search again",
+    "pass 2: knowledge gap not_in_sources; no passes left"
+   ]
+  }
+ ],
+ "errors": [],
+ "retrieval_summary": {
+  "cases": 18,
+  "extraction_gaps": [],
+  "recall_at": {
+   "1": 0.9444444444444444,
+   "3": 0.9722222222222222,
+   "5": 0.9722222222222222
+  },
+  "complete_at": {
+   "1": 0.8888888888888888,
+   "3": 0.9444444444444444,
+   "5": 0.9444444444444444
+  },
+  "mrr": 1.0
+ },
+ "score_summary": {
+  "cases": 20,
+  "outcomes": {
+   "correct_refusal": 2,
+   "answered_unanswerable": 0,
+   "false_refusal": 0,
+   "correct": 14,
+   "correct_unsupported": 0,
+   "partial": 4,
+   "wrong": 0,
+   "pending": 0,
+   "extraction_gap": 0
+  },
+  "unanswerable": 2,
+  "answerable": 18,
+  "correct_refusal_rate": 1.0,
+  "false_refusal_rate": 0.0,
+  "complete_support_rate": 0.9444444444444444,
+  "correct_rate": 0.7777777777777778,
+  "manual_assessments": 18,
+  "model_based_assessments": 0
+ },
+ "assessments_file": "evaluation/held-out/held-out-set-assessments.json",
+ "seconds": 113.01560860000609
+}

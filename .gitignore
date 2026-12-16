@@ -24,7 +24,7 @@ work/
 # Local data: documents, models, databases, run artifacts
 data/
 models/
-runs/
+/runs/
 *.sqlite
 *.sqlite3
 *.db

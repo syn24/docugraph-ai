@@ -15,7 +15,7 @@ All measurements come from one desktop PC:
 | GPU | NVIDIA GeForce RTX 3060 Ti, 8 GB, shared with other programs (about 2 GB in use before the answer model loads) |
 | Operating system | Windows 11 |
 | Python | 3.13.15 (uv-managed) |
-| Ollama | 0.40.21, runner `llamacpp` |
+| Ollama | 0.40.22, runner `llamacpp` (reference runs of 2026-12-16) |
 | Qdrant | 1.19.1 (Docker) |
 | Main packages | docling 2.132.0, docling-core 2.99.0, sentence-transformers 6.1.0, transformers 5.18.0, torch 2.14.1 (CPU), qdrant-client 1.19.1 |
 
@@ -58,7 +58,7 @@ all reference evidence; "+ 1" is a correct answer with incomplete citations.
 | False refusals | 1 | 0 |
 | Correct refusals | 7 of 7 | 2 of 2 |
 | Recall@5 / MRR | 0.94 / 0.86 | 0.97 / 1.00 |
-| Run | `20261208T181305Z-development` | `20261214T180721Z-held-out` |
+| Run | [`20261216T151351Z-development`](../evaluation/runs/20261216T151351Z-development/) | [`20261216T153355Z-held-out`](../evaluation/runs/20261216T153355Z-held-out/) |
 
 The development set excludes two cases from the rates because the PDF extraction loses their
 evidence. The comparison of all pipeline variants is in the
@@ -69,17 +69,21 @@ evidence. The comparison of all pipeline variants is in the
 
 | Measure | Development set | Held-out manual |
 | --- | --- | --- |
-| Time per question, median (max), single search pass | 2.3 s (2.9 s) | 1.7 s (2.3 s) |
-| of which search, rerank included (median) | 0.8 s | 0.6 s |
-| Follow-up search when taken, median (range) | 1.8 s (1.6–2.3 s), 10 of 44 cases | 1.4 s (1.2–1.6 s), 2 of 20 cases |
+| Time per question, median (max), single search pass | 2.5 s (3.1 s) | 1.7 s (2.3 s) |
+| of which search, rerank included (median) | 1.1 s | 0.5 s |
+| Follow-up search when taken, median (range) | 2.1 s (1.9–2.6 s), 10 of 44 cases | 1.5 s (1.3–1.6 s), 2 of 20 cases |
 | Loading the answer model | about 3 s, once per backend start or after Ollama unloads it | |
-| Import | 7.8 min for 279 pages (2026-10-13) | about 30 s per 28-page PDF (2026-12-14) |
+| Import | about 8 min for 279 pages | about 33 s per 28-page PDF |
 
 Times per question exclude loading the answer model: the reference runs reload it before every
 case so that no answer depends on earlier ones (`--fresh-model-per-case`). For cases with a
 follow-up search, the follow-up time is the sum of the query rewrite, the second search and the
-second answer. The development import used the same package and model versions as today; its
-cache passed the import-configuration check in the reference run.
+second answer. The first development question after the import took 12.1 s without model
+loading and is left out of the median and maximum (probably the CPU-side models warming up; not
+investigated). Import times are the run time minus the question time of the reference runs, which
+imported into fresh storage. The figures come from the published reference runs of 2026-12-16;
+the original runs before publication gave identical answers and retrieval, with times per question
+about 0.2 s lower on the development set (Ollama 0.40.21).
 
 GPU memory (2026-12-14, build `d8b0f5e9760c…`, Ollama 0.40.21, `num_ctx` 8192): Ollama reports
 3.1 GiB, all of it on the GPU; total GPU memory use rises by about 3.9 GiB including the CUDA

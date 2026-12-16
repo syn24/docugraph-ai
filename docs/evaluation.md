@@ -69,3 +69,19 @@ It lists all runs with their configuration and main metrics, and shows each run'
 expected and given answer, verdict and retrieved chunks; filter by outcome or language and
 download the cases as CSV. Like the main UI, it reads everything through the API
 (`GET /evaluation/runs`, `/evaluation/runs/{id}`, `/evaluation/runs/{id}/cases.csv`).
+
+## Published Reference Runs
+
+`evaluation/runs/` holds the records of the reference runs behind the published results: the
+development set with the default pipeline and the four held-out variants, run on 2026-12-16 from
+the first published commit (details in
+[evaluation/README.md](../evaluation/README.md#held-out-comparison-2026-12-14)). Each folder has
+`run.json` and `cases.csv`; GitHub shows the CSV as a table. To browse them in the evaluation
+view, start the API with the runs folder set to them:
+
+```powershell
+$env:DOCUGRAPH_RUNS_DIR = "evaluation/runs"
+uv run uvicorn docugraph.api.app:app
+```
+
+New runs still go to `runs/`, which is not versioned.

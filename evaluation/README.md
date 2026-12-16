@@ -225,7 +225,10 @@ Commits quoted in sections dated before 2026-12-16 belong to the unpublished dev
 history and cannot be checked out here; the dataset hashes, settings and versions those
 sections name still describe the runs. Runs before 2026-12-08 also used an earlier build of the
 answer model that can no longer be downloaded (see [Model Build Change](#model-build-change-2026-12-08)),
-so they cannot be repeated exactly. Run records are not versioned.
+so they cannot be repeated exactly. Their run records are not versioned. The reference runs were
+repeated from the published first commit; those records are in [runs/](runs/) (see
+[Model Build Change](#model-build-change-2026-12-08) and
+[Held-out Comparison](#held-out-comparison-2026-12-14)).
 
 ## Model Build Change (2026-12-08)
 
@@ -239,6 +242,12 @@ reranking, adaptive answering), `--fresh-model-per-case`, dataset `d9db24b48c5aâ
 `9d12ecd` on a clean tree, Ollama 0.40.21, runner `llamacpp`, seed 42, same imports as Steps 10
 and 11 (`data/hybrid/evaluation`). Compared with the Step 11 adaptive run
 `20261206T175430Z-development`, which used the same settings with the earlier build.
+
+**Published rerun (2026-12-16).** [`20261216T151351Z-development`](runs/20261216T151351Z-development/)
+repeated this run from the published first commit `4ea9e5f` on a clean tree, with fresh imports
+(collection `chunks-public`) and Ollama 0.40.22; everything else as above. All 44 answers, the
+retrieved pages and the retrieval metrics are identical to the original run, so every answer
+carries the confirmed verdict and the counts below hold for the published record.
 
 | Measure | Earlier build (Step 11) | New build |
 | --- | --- | --- |
@@ -278,6 +287,15 @@ commit `3acd5d6` on a clean tree, `qwen3.5:4b` build `d8b0f5e9760câ€¦`, runner `
 seed 42, Ollama 0.40.21, Qdrant 1.19.1. The Bosch editions were imported once into separate
 storage (`DOCUGRAPH_DATA_DIR=data/held-out`, `DOCUGRAPH_QDRANT_COLLECTION=chunks-held-out`);
 the development storage was not used. No extraction gaps.
+
+**Published reruns (2026-12-16).** [`20261216T152643Z-held-out`](runs/20261216T152643Z-held-out/)
+(dense), [`20261216T152941Z-held-out`](runs/20261216T152941Z-held-out/) (hybrid),
+[`20261216T153145Z-held-out`](runs/20261216T153145Z-held-out/) (+ reranking) and
+[`20261216T153355Z-held-out`](runs/20261216T153355Z-held-out/) (+ adaptive) repeated the four runs
+from the published first commit `4ea9e5f` on a clean tree, with a fresh import (collection
+`chunks-public-held-out`) and Ollama 0.40.22; everything else as above. All 80 answers, the
+retrieved pages and the retrieval metrics are identical to the original runs, so every answer
+carries the confirmed verdict and the table below holds for the published records.
 
 **Assessments.** Claude Code proposed verdicts for the 40 distinct answered texts. Codex
 reviewed all 40 against the verified expected answers, the original reference pages and the
