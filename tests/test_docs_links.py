@@ -67,3 +67,12 @@ def test_readme_links_the_versioned_demo_clip():
     assert clips == ["docs/media/docugraph-demo.mp4"]
     # Every recorded version stays in the Git history, so keep the clip small.
     assert (ROOT / clips[0]).stat().st_size < 5 * 1024 * 1024
+
+
+def test_readme_plays_the_uploaded_demo_clip():
+    # GitHub shows a player only for its own upload URL standing alone on a line.
+    lines = (ROOT / "README.md").read_text("utf-8").splitlines()
+    uploads = [line for line in lines if "github.com/user-attachments/assets/" in line]
+
+    assert len(uploads) == 1
+    assert re.fullmatch(r"https://github\.com/user-attachments/assets/[0-9a-f-]{36}", uploads[0])

@@ -12,8 +12,11 @@ machine.
 *A German question about the English [demo manual](examples/README.md): the weight comes from
 a specification table that compares two models, and the cited passage shows where.*
 
-**Demo:** a [56-second silent clip](docs/media/docugraph-demo.mp4) imports the demo manual and
-asks four questions, including one in German and one the manual cannot answer.
+**Demo** (56 seconds, silent): the demo manual is imported and four questions are asked, including
+one in German and one the manual cannot answer. The same clip is in the repository as
+[docs/media/docugraph-demo.mp4](docs/media/docugraph-demo.mp4).
+
+https://github.com/user-attachments/assets/9553767c-2e60-490f-ba53-ff3f5d82c2b0
 
 **Status:** working application (import, search, grounded answers, UI, evaluation). A CI
 workflow runs lint and the CPU tests on GitHub ([docs/development.md](docs/development.md)).
