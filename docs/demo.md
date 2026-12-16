@@ -75,4 +75,6 @@ ffmpeg -i work/demo-video/<name>.webm -c:v libx264 -pix_fmt yuv420p -movflags +f
 ```
 
 Record with separate storage (above), so the document list shows only the demo manual. The
-clip is not stored in the repository.
+published clip [docugraph-demo.mp4](media/docugraph-demo.mp4) (56 s, 1.4 MB) was recorded this
+way on 2026-12-15 with Ollama 0.40.22 and answer-model build `d8b0f5e9760c…`. Replace it only
+when the UI changes visibly: every version stays in the Git history.

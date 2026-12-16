@@ -59,3 +59,11 @@ def test_readme_shows_the_versioned_screenshots():
 
     assert images, "the README front page should show a screenshot"
     assert all(t.startswith("docs/images/") for t in images)
+
+
+def test_readme_links_the_versioned_demo_clip():
+    clips = [t for t in links(ROOT / "README.md") if t.endswith(".mp4")]
+
+    assert clips == ["docs/media/docugraph-demo.mp4"]
+    # Every recorded version stays in the Git history, so keep the clip small.
+    assert (ROOT / clips[0]).stat().st_size < 5 * 1024 * 1024
